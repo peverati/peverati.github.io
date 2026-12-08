@@ -10,20 +10,45 @@ header:
   overlay_filter: 0.5  
 ---
 
-# Theoretical and Computational Chemistry
+# Emergence, phase transitions, and the molecule
 
-We are focused primarily in developing affordable computational methods with good accuracy for a broad spectrum of applications in chemistry and material science. Our theoretical starting point is the most widely used method for electronic structure calculations: Density functional theory (DFT). Our current focus is on DFT calculation of spin systems, including spin dynamics. The next frontier for DFT that we are trying to tackle is calculations of spin states for large and complex system. We restrict the definition of large systems to molecules that have relevant biological activity, without periodicity (i.e., I will not consider materials in the solid-state, whose periodic nature presents several advantages and separated challenges). On the other side, complex systems include small molecules such as Cr<sub>2</sub> and stretched H<sub>2</sub> that are complicated because of their electronic configuration. The long-term goal of this project is to understand systems that are simultaneously large and complex. We are seeking for developments along two main lines: 
+Our research sits at the crossroads of **electronic structure theory** (density functional theory and beyond) and the theory of **phase transitions and quantum phase transitions**. The common thread is the study of emergent behavior in molecules: how molecular structure, shape, bonding, and spin order arise from the quantum mechanics of nuclei and electrons, and where, as a control parameter is tuned, a system changes its character. A finite molecule has no true phase transition, only crossovers and sharp thresholds, which makes the molecule a clean setting to ask what survives of a transition when the system is small, and how the approximations of electronic structure theory behave near one.
 
-- **Database and software development:** development and analysis of databases with broad chemical purpose, using modern data-science techniques. Our current focus is on the analysis of databases of spin systems. 
-- **New DFT Functionals:** methods for strong correlation (B13 and derived functionals, quantum monte carlo extension of strong-correlation functionals), and methods that are more affordable and scale better with system size (orbital-free DFT and molecular-mechanics corrected DFT in affordable basis sets).
+# Mass as a knob: the emergence of molecular structure
 
-# Applications 
+The Born-Oppenheimer (BO) approximation, which treats nuclei as infinitely heavy, is the foundation of the modern concept of molecular structure. We test its boundaries by making the nuclear mass a tuning parameter and solving the full quantum problem of nuclei and electrons together, with no Born-Oppenheimer separation, using high-accuracy variational calculations compared against the exact BO limit. This lets us watch a molecule appear as a function of mass.
 
+**Paper 1: the three-particle family {X<sup>+</sup>,X<sup>+</sup>,e<sup>-</sup>}.** As a function of the mass ratio M = m<sub>X</sub>/m<sub>e</sub>:
 
-- **Bio-organic chemistry**, study of the uncaging mechanism of molecular photo-responsive caging compound to deliver neurotransmitter to the brain. In collaboration with [Dr. Nasri Nesnas](https://research.fit.edu/nesnas/)
+- We computed the threshold masses of all 23 excited levels bound below M = 100, with certified upper bounds.
+- The BO approximation places every threshold too late by a nearly constant amount, which a parameter-free theory explains and predicts: 18 of 18 symmetric levels passed predictions frozen before the exact calculations.
+- The ground state changes character gradually, over a crossover 2.3 decades wide in M, while the thresholds themselves are sharp landmarks: the first rotational level binds at M = 4.208 and the first vibrational level at M = 9.526, where BO places them at 5.54 and 11.08.
+- The BO picture therefore orders the spectrum correctly at finite mass and shifts it by an amount that can be computed.
 
-# Philosophy of Science
-A recent interest of our group is the philosophy of science and education in chemistry. On this line of research, we focus on three important areas of the philosophy of chemistry:
+Preprint: [Where does a molecule begin? (arXiv:2611.28300)](https://arxiv.org/abs/2611.28300), submitted to Phys. Chem. Chem. Phys.
+
+**Ongoing and planned.** We are extending the program to the five-particle family {X<sup>+</sup>,X<sup>+</sup>,X<sup>+</sup>,e<sup>-</sup>,e<sup>-</sup>} to ask when a molecule acquires a shape, then to handedness and the role of the environment, and we are developing an open few-body software suite for exact non-Born-Oppenheimer calculations. Calculations run on in-house hardware and on the Florida Tech [ai.panther](https://research.fit.edu/craft/aipanther/) cluster.
+
+# Phase transitions in electronic structure
+
+Mean-field methods such as Hartree-Fock have genuine non-analytic points, for instance the Coulson-Fischer point where a symmetry-broken solution appears, whereas the exact solution of the same finite system only crosses over smoothly. We are asking how these two descriptions relate for molecules, which exact-state signatures of a crossover can be defined independently of how a system is parametrized, and what this reveals about when approximate electronic structure methods can be trusted. This line of work grows directly out of the emergence-of-structure program above.
+
+# Density functional theory and strong correlation
+
+Our theoretical starting point for practical calculations is the most widely used method for electronic structure, density functional theory (DFT). Our current focus is on DFT calculations of spin systems, including spin dynamics. The next frontier we are trying to tackle is calculations of spin states for large and complex systems. We restrict the definition of large systems to molecules with relevant biological activity, without periodicity. Complex systems include small molecules such as Cr<sub>2</sub> and stretched H<sub>2</sub>, which are difficult because of their electronic configuration. The long-term goal is to understand systems that are simultaneously large and complex. We seek developments along two main lines:
+
+- **New DFT functionals:** methods for strong correlation (B13 and derived functionals, quantum Monte Carlo extension of strong-correlation functionals), and methods that are more affordable and scale better with system size (orbital-free DFT and molecular-mechanics corrected DFT in affordable basis sets).
+- **Databases and software:** development and analysis of databases with broad chemical purpose, using modern data-science techniques, with a current focus on databases of spin systems. See the [Software page](/Software/) for the ACCDB and ASCDB web interfaces and our other open-source tools.
+
+![](/assets/images/TheoCompChem.png){: .align-center width="500"}
+
+# Applications and collaborations
+
+- **Bio-organic and photochemistry:** computational study of the mechanisms of photo-responsive molecules, including the uncaging of caged compounds to deliver neurotransmitters, and light-activated metal chelators. In collaboration with [Dr. Nasri Nesnas](https://research.fit.edu/nesnas/). See, for example, our paper on [light-activated Ca<sup>2+</sup> chelation](/Publications/).
+
+# Philosophy of science
+
+Emergence is also a question about how we think about chemistry. A recent interest of our group is the philosophy of science and education in chemistry. On this line of research, we focus on three important areas of the philosophy of chemistry:
 
 - The importance of models and simulations, and their relations with experiment and reality.
 - Symmetry breaking and the emergence of complexity.
