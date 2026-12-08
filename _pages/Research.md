@@ -14,7 +14,7 @@ header:
 
 Our research sits at the crossroads of **electronic structure theory** (density functional theory and beyond) and the theory of **phase transitions and quantum phase transitions**. The common thread is the study of emergent behavior in molecules: how molecular structure, shape, bonding, and spin order arise from the quantum mechanics of nuclei and electrons, and where, as a control parameter is tuned, a system changes its character. A finite molecule has no true phase transition, only crossovers and sharp thresholds, which makes the molecule a clean setting to ask what survives of a transition when the system is small, and how the approximations of electronic structure theory behave near one.
 
-# Mass as a knob: the emergence of molecular structure
+# Mass as a tuning knob: the emergence of molecular structure
 
 The Born-Oppenheimer (BO) approximation, which treats nuclei as infinitely heavy, is the foundation of the modern concept of molecular structure. We test its boundaries by making the nuclear mass a tuning parameter and solving the full quantum problem of nuclei and electrons together, with no Born-Oppenheimer separation, using high-accuracy variational calculations compared against the exact BO limit. This lets us watch a molecule appear as a function of mass.
 

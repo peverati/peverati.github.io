@@ -17,7 +17,7 @@ Our group studies **emergence in molecular systems**: how molecular structure, s
 
 # Featured research
 
-## Mass as a knob: the emergence of molecular structure
+## Mass as a tuning knob: the emergence of molecular structure
 The Born-Oppenheimer approximation, which treats nuclei as infinitely heavy, underlies the very concept of molecular structure. We turn the nuclear mass into a tuning parameter and solve the quantum problem exactly, to see how a molecule appears as the mass of its nuclei increases.
 
 - For the three-particle family {X<sup>+</sup>,X<sup>+</sup>,e<sup>-</sup>} we computed the threshold masses of all 23 excited levels bound below a mass ratio of 100, with certified upper bounds.
