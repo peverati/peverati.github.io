@@ -105,9 +105,6 @@ author:
     - label: "Website"
       icon: "fas fa-fw fa-link"
       #url: "https://peverati.github.io"
-    - label: "X"
-      icon: "fab fa-fw fa-square-x-twitter"
-      url: "https://x.com/peverati_res"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/peverati"
@@ -124,9 +121,6 @@ author:
 # Site Footer
 footer:
   links:
-    - label: "X"
-      icon: "fab fa-fw fa-square-x-twitter"
-      url: "https://x.com/peverati_res"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/peverati"
