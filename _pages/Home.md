@@ -39,6 +39,6 @@ We develop affordable density functionals for systems where electrons are strong
 
 # Collaborations and applications
 
-We collaborate with experimental groups at Florida Tech on the mechanisms of photochemical reactions, for example photo-responsive molecules that release or bind species on demand. See the [Research page](/Research/) for details.
+We collaborate with experimental groups at Florida Tech on the mechanisms of photochemical reactions, for example photo-responsive molecules that release or bind species on demand, and with Dr. Manasvi Lingam on astrochemistry, modeling the photopigments that could power photosynthesis on other worlds. See the [Research page](/Research/) for details.
 
 <a class="twitter-timeline" data-width="400" data-tweet-limit="1" data-theme="dark" href="https://twitter.com/peverati_res?ref_src=twsrc%5Etfw">Tweets by peverati_res</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
