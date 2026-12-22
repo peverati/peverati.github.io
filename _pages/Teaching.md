@@ -21,8 +21,8 @@ The textbook for the physical chemistry 2 course is available [HERE](https://pev
 ## Advanced Physical Chemistry (CHM 5111):
 The computational lab website, with the ten experiments and the lecture notes, is available [HERE](https://peverati.github.io/advpchem)
 
-## Symmetry Breaking in Electronic Structure (graduate research):
-The guided introduction to the project, starting from the stretching of H₂, is available [HERE](https://peverati.github.io/symmetry-breaking)
+## SB-DFT Primer (graduate research):
+A primer on density functional theory and symmetry breaking in electronic structure, for new members of the group, is available [HERE](https://peverati.github.io/sb-dft_primer)
 
 ## Contacts
 My office is #334 in the Olin Physical Science Building (OPS)
