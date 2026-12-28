@@ -15,6 +15,10 @@ Here's a link to my Google Scholar profile: [![Google: Scholar](https://img.shie
 And below is a list of all publications, in reverse chronological order (most recent at the top). Notice that you can click on the badge to go directly to the DOI on the publisher's website. A green badge means that the article is available free of charge, either as an open-access publication or a pre-print. For red badges, I don't have the ability to link to a pdf because the Journal has the publishing rights (the good news is that most of our articles are green-badges, we try everything that we can to make this happen.) The github badge, when available, will bring you to the supporting information and additional material (e.g. codes, databases, etc.)
 
 # PVRT Research Lab:
+1. Förster, A.; Aguirre, N.F.; Alibakhshi, A.; Baldwin, A.; Beck, R.D.; et al. (including Peverati, R.); Kroes, G.-J.; "Towards the accurate prediction of barriers for reactions on metal surfaces" Phys. Chem. Chem. Phys. 2027, accepted.
+[![DOI:10.1039/D6CP02840C](https://img.shields.io/badge/DOI-10.1039/D6CP02840C-green)](https://doi.org/10.1039/D6CP02840C){:target="_blank"}
+1. Feng, X.; Rettig, A.; Witek, J.; Nanda, K.D.; Liu, K.-Y.; et al. (including Peverati, R.); "Expanding the Q-Chem universe: Multifaceted advances in structure theory and simulation for molecules and materials in Q-Chem 7" ChemRxiv 2026.
+[![ChemRxiv:preprint](https://img.shields.io/badge/ChemRxiv-preprint-green)](https://doi.org/10.26434/chemrxiv.15013840/v1){:target="_blank"}
 1. Peverati, R.; "Where does a molecule begin? Threshold masses of three-particle Coulomb systems and a predictive theory of their Born-Oppenheimer offsets" submitted to Phys. Chem. Chem. Phys. 2026.
 [![arXiv:preprint](https://img.shields.io/badge/arXiv-preprint-green)](https://arxiv.org/abs/2611.28300){:target="_blank"}
 1. Egodawaththa, N.M.; Rajhel, O.; Ma, J.; Guruge, C.; Pabarue, A.B.; Harris, E.; Peverati, R.; Nesnas, N.; "Highly efficient Ca<sup>2+</sup> chelation activated by visible light" Org. Biomol. Chem. 2024, 22, 7194-7202.
