@@ -32,6 +32,8 @@ The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everythin
 
 ## The colors
 
+**Where Coulomb6 comes from.** We developed Coulomb6 for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
+
 | | Light | Dark slides | Line |
 |---|---|---|---|
 | Black | `#000000` | `#E6E4DF` | solid |
@@ -41,7 +43,7 @@ The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everythin
 | Purple | `#420874` | `#9761B3` | dash-dot-dotted |
 | Violet | `#6A50FE` | `#9585FF` | dotted |
 
-The dark background is `#17171A`.
+The dark background is `#17171A`. The dark set is made for screens, not for grey print.
 
 ![The same figure for a dark slide](/assets/pete-style/example-dark.png){: width="480"}
 
