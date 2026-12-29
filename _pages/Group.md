@@ -29,4 +29,8 @@ header:
 - Tegla Jones - Currently Ph.D. Student @ Tokyo Tech
 
 # Computing:
-- [AI.Panther](https://research.fit.edu/craft/aipanther/), the high-performance computing cluster of Florida Tech
+We run our large calculations on [AI.Panther](https://research.fit.edu/craft/aipanther/), the high-performance computing cluster of Florida Tech. Dr. Peverati is a co-PI of the National Science Foundation grant that paid for it.
+
+**If you used AI.Panther for a paper, thesis or poster, you must acknowledge the grant.** Copy this sentence:
+
+> Computations were performed on the AI.Panther cluster at the Florida Institute of Technology, which was acquired with support from the National Science Foundation Major Research Instrumentation program (Award No. 2016818, "Acquisition of a High Performance GPU/CPU Cluster for Research and Innovation in Computational Sciences and Engineering").
