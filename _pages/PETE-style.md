@@ -34,6 +34,14 @@ $$
 
 Only the equations are in LaTeX. The text around them stays in Markdown.
 
+**Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PNG and as PDF with the same name. Then write this line where the figure should go, with an empty line before and after it:
+
+```
+![Energy levels of the hydrogen atom.](figures/energies.png)
+```
+
+The text in square brackets is the caption, and the part in parentheses is the file. Always write the name of the PNG, which is the one GitHub shows. The converter uses the PDF for the final document and numbers the figure for you. In a thesis chapter, write `../figures/` instead of `figures/`.
+
 **All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
 
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
