@@ -12,7 +12,9 @@ header:
 
 # One look for all our figures and documents
 
-PETE-style (**PE**verati **TE**mplate) is the style of our group, for [figures](#figures) and for [documents](#documents). For figures, it has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
+PETE-style is the style of our group, for [figures](#figures) and for [documents](#documents). The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
+
+For figures, it has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
 
 ![Radial distributions of the hydrogen atom in PETE-style](/assets/pete-style/example-light.png){: width="480"}
 
