@@ -35,7 +35,7 @@ We develop affordable density functionals for systems where electrons are strong
 
 [More on the Research page](/Research/){: .btn .btn--primary}
 [Publications](/Publications/){: .btn .btn--primary}
-[Software and databases](/Software/){: .btn .btn--primary}
+[Software and resources](/Software/){: .btn .btn--primary}
 
 # Collaborations and applications
 

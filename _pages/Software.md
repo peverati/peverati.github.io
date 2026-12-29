@@ -1,5 +1,5 @@
 ---
-title:  "Software"
+title:  "Resources"
 layout: archive
 permalink: /Software/
 author_profile: true
@@ -10,13 +10,82 @@ header:
   overlay_filter: 0.5  
 ---
 
-Our software and databases are released under GNU-GPL license on github:
+Software, databases, styles and guides from our group. Our own work is free to download.
 
-- ACCDB: [web interface](/ACCDB/) - [github](https://github.com/peverati/ACCDB)
-- ASCDB: [web interface](/ASCDB/) - [github](https://github.com/peverati/ASCDB)
-- [IQmolX](https://github.com/peverati/IQmolX)
-- [QMC-SW](https://github.com/peverati/QMC-SW)
+## New
 
-We also share our style for figures (matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more) and documents (Markdown to PDF, Word and LaTeX), under the MIT license: [PETE-style](/PETE-style/)
+<div class="feature__wrapper">
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-teaser"><img src="/assets/resources/pete-style.png" alt="A figure in PETE-style"></div>
+<div class="archive__item-body">
+<h3 class="archive__item-title">PETE-style</h3>
+<p class="page__meta">December 2026</p>
+<div class="archive__item-excerpt"><p>One look for all our figures and documents: settings for matplotlib, gnuplot, R, LaTeX and more, six colors that work for color-blind readers, and a kit that turns Markdown into PDF, Word and LaTeX.</p></div>
+<p><a href="/PETE-style/" class="btn btn--primary btn--small">Open</a></p>
+</div></div></div>
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-teaser"><img src="/assets/resources/threshold-masses.png" alt="Bound levels and threshold masses"></div>
+<div class="archive__item-body">
+<h3 class="archive__item-title">Threshold masses</h3>
+<p class="page__meta">November 2026</p>
+<div class="archive__item-excerpt"><p>Code and data for our paper <em>Where does a molecule begin?</em>, with exact solvers for three charged particles and everything needed to remake each figure and table.</p></div>
+<p><a href="https://github.com/peverati/threebody-threshold-masses" class="btn btn--primary btn--small">GitHub</a> <a href="https://arxiv.org/abs/2611.28300" class="btn btn--inverse btn--small">Paper</a> <a href="https://doi.org/10.5281/zenodo.24398482" class="btn btn--inverse btn--small">Zenodo</a></p>
+</div></div></div>
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-teaser"><img src="/assets/resources/iqmolx.png" alt="A molecular orbital calculated with xtb and shown in IQMolX"></div>
+<div class="archive__item-body">
+<h3 class="archive__item-title">IQMolX</h3>
+<p class="page__meta">November 2026</p>
+<div class="archive__item-excerpt"><p>A molecular builder and viewer based on IQmol 3, with fast xtb calculations inside the program and a link to machine learning potentials and PySCF. Ready to install on Macs with Apple Silicon.</p></div>
+<p><a href="https://github.com/peverati/IQmolX/releases" class="btn btn--primary btn--small">Download</a> <a href="https://github.com/peverati/IQmolX" class="btn btn--inverse btn--small">GitHub</a></p>
+</div></div></div>
+</div>
 
-Also, if you are a group member, you should read [our GitHub guide](/GitHub/) and then head over to [our group page on GitHub](https://github.com/PVRT-Research) and start to contribute there. Also, we are official developers of Q-Chem, please head on over [Q-Chem website](http://www.q-chem.com/) or to [Q-Chem developer website](https://jubilee.q-chem.com/trac) to know more.
+## Databases
+
+Reference data for testing and developing electronic structure methods.
+
+<div class="feature__wrapper">
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-body">
+<h3 class="archive__item-title">CLB18</h3>
+<p class="page__meta">2021</p>
+<div class="archive__item-excerpt"><p>18 molecules with unusually long carbon-carbon bonds, to test how well methods predict structures.</p></div>
+<p><a href="https://github.com/peverati/CLB18" class="btn btn--primary btn--small">GitHub</a> <a href="https://doi.org/10.1016/j.cplett.2020.138281" class="btn btn--inverse btn--small">Paper</a></p>
+</div></div></div>
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-body">
+<h3 class="archive__item-title">ASCDB</h3>
+<p class="page__meta">2019</p>
+<div class="archive__item-excerpt"><p>A small database that stands for the large ones: 200 data points, chosen with statistical methods, that cover a broad range of chemistry.</p></div>
+<p><a href="/ASCDB/" class="btn btn--primary btn--small">Browse</a> <a href="https://github.com/peverati/ASCDB" class="btn btn--inverse btn--small">GitHub</a> <a href="https://doi.org/10.1039/C9CP03211H" class="btn btn--inverse btn--small">Paper</a></p>
+</div></div></div>
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-body">
+<h3 class="archive__item-title">ACCDB</h3>
+<p class="page__meta">2019</p>
+<div class="archive__item-excerpt"><p>A large collection of chemistry databases in one format, with more than 10,000 geometries and the tools to run them automatically.</p></div>
+<p><a href="/ACCDB/" class="btn btn--primary btn--small">Browse</a> <a href="https://github.com/peverati/ACCDB" class="btn btn--inverse btn--small">GitHub</a> <a href="https://doi.org/10.1002/jcc.25761" class="btn btn--inverse btn--small">Paper</a></p>
+</div></div></div>
+</div>
+
+## Guides
+
+- **[SB-DFT Primer](https://peverati.github.io/sb-dft_primer)** (2026): an introduction to density functional theory and symmetry breaking, for new members of the group.
+- **[GitHub for the group](/GitHub/)** (2026): how we write, share and comment on documents. There is also an optional guide to [GitHub from the command line](/GitHub-command-line/).
+- **[The Devil in the Details](https://github.com/peverati/Devil_DFT_Tutorial_IJQC_2020)** (2020): files for our tutorial review on the overlooked choices in density functional calculations.
+
+Textbooks and course material are on the [Teaching page](/Teaching/).
+
+## More software
+
+- **[Q-Chem](https://www.q-chem.com/)**: we are official developers of this commercial quantum chemistry program. Developers can sign in to the [developer site](https://jubilee.q-chem.com/trac).
+- **[QMC-SW](https://github.com/peverati/QMC-SW)** (2019): a workflow for quantum Monte Carlo calculations with CASINO ([paper](https://doi.org/10.1016/j.softx.2018.11.001)).
+
+## For group members
+
+Start with the [GitHub guide](/GitHub/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
+
+## Licenses
+
+The databases, IQMolX and QMC-SW use the GNU GPL. PETE-style and the threshold-mass code use the MIT license, and the threshold-mass data CC BY 4.0. If you use our work in a paper, please cite the paper that goes with it.
