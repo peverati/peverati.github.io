@@ -21,6 +21,7 @@ And below is a list of all publications, in reverse chronological order (most re
 [![ChemRxiv:preprint](https://img.shields.io/badge/ChemRxiv-preprint-green)](https://doi.org/10.26434/chemrxiv.15013840/v1){:target="_blank"}
 1. Peverati, R.; "Where does a molecule begin? Threshold masses of three-particle Coulomb systems and a predictive theory of their Born-Oppenheimer offsets" submitted to Phys. Chem. Chem. Phys. 2026.
 [![arXiv:preprint](https://img.shields.io/badge/arXiv-preprint-green)](https://arxiv.org/abs/2611.28300){:target="_blank"}
+[![github](https://img.shields.io/badge/github-lightgrey?style=flat&logo=github)](https://github.com/peverati/threebody-threshold-masses){:target="_blank"}
 1. Egodawaththa, N.M.; Rajhel, O.; Ma, J.; Guruge, C.; Pabarue, A.B.; Harris, E.; Peverati, R.; Nesnas, N.; "Highly efficient Ca<sup>2+</sup> chelation activated by visible light" Org. Biomol. Chem. 2024, 22, 7194-7202.
 [![DOI:10.1039/D4OB00951G](https://img.shields.io/badge/DOI-10.1039/D4OB00951G-990033)](https://doi.org/10.1039/D4OB00951G){:target="_blank"}
 [![ChemRxiv:preprint](https://img.shields.io/badge/ChemRxiv-preprint-green)](https://chemrxiv.org/engage/chemrxiv/article-details/65e8f5ece9ebbb4db91888d1){:target="_blank"}
