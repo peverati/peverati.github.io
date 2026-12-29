@@ -109,7 +109,7 @@ $$
 
 - **Empty lines** separate paragraphs, and go before and after every list, table and equation.
 - **Equations** are written in LaTeX, inside the Markdown file: between `$` signs in the line, or between `$$` signs on their own.
-- **Figures** follow [PETE-style](/PETE-style/#figures). Save each one as PNG, with 300 dpi or more. For a journal paper, save a PDF too.
+- **Figures** follow [PETE-style](/PETE-style/#figures). It is better to always save both a PDF and a PNG, with the same name. GitHub shows the PNG, and the PDF goes into the final document. For internal reports, PNG alone is allowed.
 - **References** come from Zotero. Export them as `references.bib`, and use the citation keys in the text.
 
 GitHub shows the text, equations, tables and figures when you open the file. A few things look unfinished there, such as citations and captions. They come out right in the PDF.
