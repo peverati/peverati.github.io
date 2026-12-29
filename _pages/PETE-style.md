@@ -22,6 +22,8 @@ PETE-style is the style of our group, for [documents](#documents) and for the [f
 
 Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
+**All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
+
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
 - **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
@@ -83,8 +85,8 @@ PETE-style has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel a
 
 ### The idea
 
-- **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
 - **Six colors, called Coulomb6.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
+- **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
 - **Never color alone.** Each color has its own line style.
 - **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
 - **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
