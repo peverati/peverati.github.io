@@ -20,6 +20,9 @@ PETE-style is the style of our group, for [documents](#documents) and for the [f
 
 > Internal documents in the group are written in Markdown. The `.md` file is the original. PDF, Word and LaTeX versions are made from it and never edited by hand.
 
+- **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
+- **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
+
 Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
 **Equations are written in LaTeX, inside the Markdown file.** Put a short one between single dollar signs, and a longer one between double dollar signs on lines of their own:
@@ -34,18 +37,17 @@ $$
 
 Only the equations are in LaTeX. The text around them stays in Markdown.
 
-**Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PNG and as PDF with the same name. Then write this line where the figure should go, with an empty line before and after it:
+**Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PNG with 300 dpi or more, which is what our settings files for matplotlib do. Then write this line where the figure should go, with an empty line before and after it:
 
 ```
 ![Energy levels of the hydrogen atom.](figures/energies.png)
 ```
 
-The text in square brackets is the caption, and the part in parentheses is the file. Always write the name of the PNG, which is the one GitHub shows. The converter uses the PDF for the final document and numbers the figure for you. In a thesis chapter, write `../figures/` instead of `figures/`.
+The text in square brackets is the caption, and the part in parentheses is the file. The figure is numbered for you. In a thesis chapter, write `../figures/` instead of `figures/`.
+
+PNG is enough for internal documents and theses. For a journal paper, also save the figure as PDF, because journals prefer it for line plots and it stays sharp at any size. Keep the script that makes the figure, so you can do this later.
 
 **All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
-
-- **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
-- **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
 We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
