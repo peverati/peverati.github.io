@@ -10,62 +10,9 @@ header:
   overlay_filter: 0.5  
 ---
 
-# One look for all our figures and documents
+# One look for all our documents and figures
 
-PETE-style is the style of our group, for [figures](#figures) and for [documents](#documents). The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
-
-For figures, it has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
-
-![Radial distributions of the hydrogen atom in PETE-style](/assets/pete-style/example-light.png){: width="480"}
-
-## Figures
-
-### The idea
-
-- **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
-- **Six colors, called Coulomb6.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
-- **Never color alone.** Each color has its own line style.
-- **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
-- **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
-
-| Wrong | Right |
-|---|---|
-| ![Program defaults](/assets/pete-style/wrong.png) | ![PETE-style](/assets/pete-style/right.png) |
-
-The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everything.
-
-### The colors
-
-**Where Coulomb6 comes from.** We developed Coulomb6 for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
-
-| | Light | Dark slides | Line |
-|---|---|---|---|
-| Black | `#000000` | `#E6E4DF` | solid |
-| Cyan | `#10C4E0` | `#10C4E0` | long dashes |
-| Wine | `#96223E` | `#E0708C` | short dashes |
-| Orange | `#F55904` | `#FF7D38` | dash-dotted |
-| Purple | `#420874` | `#9761B3` | dash-dot-dotted |
-| Violet | `#6A50FE` | `#9585FF` | dotted |
-
-The dark background is `#17171A`. The dark set is made for screens, not for grey print.
-
-![The same figure for a dark slide](/assets/pete-style/example-dark.png){: width="480"}
-
-### Download the figure style
-
-**[Everything in one file (pete-style.zip, 1.3 MB)](/assets/pete-style/pete-style.zip)**: the settings, an example for each program, the rule sheet and the instructions.
-
-| Program | How to install, in short | Status |
-|---|---|---|
-| matplotlib | copy `matplotlibrc` and the style files to your matplotlib folder | tested |
-| gnuplot | copy the lines of `pete-style.gp` into `~/.gnuplot` | tested |
-| R and ggplot2 | `source("pete_style.R")` | tested |
-| Plotly (Python) | `import pete_plotly` | tested |
-| LaTeX (pgfplots) | `\usepackage{pete-style}` | tested |
-| Excel, Word, PowerPoint | add the color set, copy the sample chart | not yet tested in Office |
-| Origin, MATLAB, Julia | see the instructions | not yet tested |
-
-The full instructions for Mac, Windows and Linux are in `README.md` inside the download. If you already have a settings file, add our lines to it instead of replacing it.
+PETE-style is the style of our group, for [documents](#documents) and for the [figures](#figures) in them. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
 
 ## Documents
 
@@ -127,6 +74,59 @@ python3 ~/pete-documents/convert.py report.md
 This makes `report.pdf`. Add `word`, `latex` or `all` at the end for the other formats. You need Python, [Pandoc](https://pandoc.org/installing.html) and, for PDFs, LaTeX.
 
 The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
+
+## Figures
+
+PETE-style has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
+
+![Radial distributions of the hydrogen atom in PETE-style](/assets/pete-style/example-light.png){: width="480"}
+
+### The idea
+
+- **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
+- **Six colors, called Coulomb6.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
+- **Never color alone.** Each color has its own line style.
+- **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
+- **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
+
+| Wrong | Right |
+|---|---|
+| ![Program defaults](/assets/pete-style/wrong.png) | ![PETE-style](/assets/pete-style/right.png) |
+
+The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everything.
+
+### The colors
+
+**Where Coulomb6 comes from.** We developed Coulomb6 for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
+
+| | Light | Dark slides | Line |
+|---|---|---|---|
+| Black | `#000000` | `#E6E4DF` | solid |
+| Cyan | `#10C4E0` | `#10C4E0` | long dashes |
+| Wine | `#96223E` | `#E0708C` | short dashes |
+| Orange | `#F55904` | `#FF7D38` | dash-dotted |
+| Purple | `#420874` | `#9761B3` | dash-dot-dotted |
+| Violet | `#6A50FE` | `#9585FF` | dotted |
+
+The dark background is `#17171A`. The dark set is made for screens, not for grey print.
+
+![The same figure for a dark slide](/assets/pete-style/example-dark.png){: width="480"}
+
+### Download the figure style
+
+**[Everything in one file (pete-style.zip, 1.3 MB)](/assets/pete-style/pete-style.zip)**: the settings, an example for each program, the rule sheet and the instructions.
+
+| Program | How to install, in short | Status |
+|---|---|---|
+| matplotlib | copy `matplotlibrc` and the style files to your matplotlib folder | tested |
+| gnuplot | copy the lines of `pete-style.gp` into `~/.gnuplot` | tested |
+| R and ggplot2 | `source("pete_style.R")` | tested |
+| Plotly (Python) | `import pete_plotly` | tested |
+| LaTeX (pgfplots) | `\usepackage{pete-style}` | tested |
+| Excel, Word, PowerPoint | add the color set, copy the sample chart | not yet tested in Office |
+| Origin, MATLAB, Julia | see the instructions | not yet tested |
+
+The full instructions for Mac, Windows and Linux are in `README.md` inside the download. If you already have a settings file, add our lines to it instead of replacing it.
 
 ## License and help
 

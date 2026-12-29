@@ -20,7 +20,7 @@ Software, databases, styles and guides from our group. Our own work is free to d
 <div class="archive__item-body">
 <h3 class="archive__item-title">PETE-style</h3>
 <p class="page__meta">December 2026</p>
-<div class="archive__item-excerpt"><p>One look for all our figures and documents: settings for matplotlib, gnuplot, R, LaTeX and more, six colors that work for color-blind readers, and a kit that turns Markdown into PDF, Word and LaTeX.</p></div>
+<div class="archive__item-excerpt"><p>One look for all our documents and figures: a kit that turns Markdown into PDF, Word and LaTeX, settings for matplotlib, gnuplot, R, LaTeX and more, and six colors that work for color-blind readers.</p></div>
 <p><a href="/PETE-style/" class="btn btn--primary btn--small">Open</a></p>
 </div></div></div>
 <div class="feature__item"><div class="archive__item">
