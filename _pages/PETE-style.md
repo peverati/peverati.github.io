@@ -22,6 +22,18 @@ PETE-style is the style of our group, for [documents](#documents) and for the [f
 
 Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
+**Equations are written in LaTeX, inside the Markdown file.** Put a short one between single dollar signs, and a longer one between double dollar signs on lines of their own:
+
+```
+The energy is $E = -Z^2/2n^2$, or on its own line:
+
+$$
+E_n = -\frac{Z^2}{2n^2}
+$$
+```
+
+Only the equations are in LaTeX. The text around them stays in Markdown.
+
 **All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
 
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
@@ -59,7 +71,7 @@ The format follows the templates of the university library. We have not yet chec
 
 - The "Summary" section becomes the abstract.
 - Figures, tables and references are numbered.
-- Equations are written in LaTeX, so they move to a paper unchanged.
+- The LaTeX equations move to a paper unchanged.
 - Figures made in PETE-style fit one column exactly.
 - The LaTeX version is a REVTeX file, ready to grow into a paper.
 
