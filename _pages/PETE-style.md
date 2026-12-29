@@ -10,13 +10,15 @@ header:
   overlay_filter: 0.5  
 ---
 
-# One look for all our figures
+# One look for all our figures and documents
 
-PETE-style (**PE**verati **TE**mplate) is the figure style of our group. It has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
+PETE-style (**PE**verati **TE**mplate) is the style of our group, for [figures](#figures) and for [documents](#documents). For figures, it has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
 
 ![Radial distributions of the hydrogen atom in PETE-style](/assets/pete-style/example-light.png){: width="480"}
 
-## The idea
+## Figures
+
+### The idea
 
 - **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
 - **Six colors, called Coulomb6.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
@@ -30,7 +32,7 @@ PETE-style (**PE**verati **TE**mplate) is the figure style of our group. It has 
 
 The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everything.
 
-## The colors
+### The colors
 
 **Where Coulomb6 comes from.** We developed Coulomb6 for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
 
@@ -47,7 +49,7 @@ The dark background is `#17171A`. The dark set is made for screens, not for grey
 
 ![The same figure for a dark slide](/assets/pete-style/example-dark.png){: width="480"}
 
-## Download
+### Download the figure style
 
 **[Everything in one file (pete-style.zip, 1.3 MB)](/assets/pete-style/pete-style.zip)**: the settings, an example for each program, the rule sheet and the instructions.
 
@@ -62,5 +64,62 @@ The dark background is `#17171A`. The dark set is made for screens, not for grey
 | Origin, MATLAB, Julia | see the instructions | not yet tested |
 
 The full instructions for Mac, Windows and Linux are in `README.md` inside the download. If you already have a settings file, add our lines to it instead of replacing it.
+
+## Documents
+
+### The rule
+
+> Internal documents in the group are written in Markdown. The `.md` file is the original. PDF, Word and LaTeX versions are made from it and never edited by hand.
+
+Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
+
+- **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, and first drafts of papers and thesis chapters.
+- **Not in Markdown:** theses and papers once they are in their final template, documents that outside co-authors edit in Word, university forms, and slides.
+
+We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
+
+### One column or two
+
+All our documents have the look of REVTeX, the LaTeX class of the American Physical Society. There are three versions, made from the same Markdown text:
+
+| | One column | Two columns, short | Two columns, long |
+|---|---|---|---|
+| Use it for | internal documents and everything simple | short work close to publication, or shared with co-workers | longer work of the same kind |
+| Looks like | a clean report | a letter in *Physical Review Letters* | a full article in *Physical Review* |
+| Section titles | on the left | centered | centered and numbered: I, then A, then 1 |
+| At the top of the file | nothing, it is the default | `columns: 2` | `columns: 2` |
+| Example | [PDF](/assets/pete-style/starter.pdf) | [PDF](/assets/pete-style/starter-two-columns.pdf) | [PDF](/assets/pete-style/starter-long.pdf) |
+
+| One column | Two columns, short | Two columns, long |
+|---|---|---|
+| ![A report in one column](/assets/pete-style/document-one.png) | ![The same report as a letter](/assets/pete-style/document-two.png) | ![The same report with numbered sections](/assets/pete-style/document-long.png) |
+
+In two columns, the length decides. Up to 3,750 words, the limit of a letter, you get the short version, and above that the long one. To choose yourself, write `numbered: yes` or `numbered: no` at the top.
+
+When a journal, a funding agency or the university has its own template, that template wins. Our figures and tables stay the same.
+
+### What is done for you
+
+- The "Summary" section becomes the abstract.
+- Figures, tables and references are numbered.
+- Equations are written in LaTeX, so they move to a paper unchanged.
+- Figures made in PETE-style fit one column exactly.
+- The LaTeX version is a REVTeX file, ready to grow into a paper.
+
+### Download the document kit
+
+**[pete-documents.zip](/assets/pete-style/pete-documents.zip)**: the starter file, the converter, the three examples and the instructions.
+
+Copy `starter.md`, write in it, and run one command (on Windows, `python` instead of `python3`):
+
+```
+python3 ~/pete-documents/convert.py report.md
+```
+
+This makes `report.pdf`. Add `word`, `latex` or `all` at the end for the other formats. You need Python, [Pandoc](https://pandoc.org/installing.html) and, for PDFs, LaTeX.
+
+The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
+
+## License and help
 
 PETE-style is free to use and change under the MIT license. If something does not work in your program, please [write to me](mailto:rpeverati@fit.edu).
