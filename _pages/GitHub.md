@@ -46,7 +46,8 @@ Everyone uses the same folders:
 ```
 reports/    progress reports and anything I should comment on
 notes/      meeting notes, how-to guides, notes on calculations
-drafts/     first drafts of papers and thesis chapters
+drafts/     first drafts of papers
+thesis/     your thesis, one file per chapter
 ```
 
 Each folder has its own `figures` folder and `references.bib`. Name files with the date first and no spaces: `2027-01-15-hydrogen-test.md`.
@@ -122,6 +123,8 @@ python3 ~/pete-documents/convert.py 2027-01-15-hydrogen-test.md
 
 You get one column, which is right for internal documents. For work close to publication, or for co-workers, write `columns: 2` at the top of the file. Longer documents then get numbered sections. [See all versions](/PETE-style/#one-column-or-two).
 
+Your thesis works the same way: copy the `thesis` folder from the kit, and [keep it in Markdown to the end](/PETE-style/#theses). Send me one chapter at a time as a pull request.
+
 Never edit the PDF, Word or LaTeX version of an internal document. Change the `.md` file and convert it again.
 
 ## What never goes on GitHub
@@ -146,3 +149,7 @@ Private does not mean secret, and deleting a file does not remove it from the hi
 | The PDF is not made | Read the last lines in the terminal. Usually it is a missing `$` or a missing file. |
 
 Still stuck after 15 minutes? [Write to me](mailto:rpeverati@fit.edu) with a screenshot.
+
+## Ready for more?
+
+GitHub Desktop is all you need for our work. If you like the terminal, or you work on a remote computer without a screen, there is an optional guide to [GitHub from the command line](/GitHub-command-line/).

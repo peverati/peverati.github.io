@@ -73,8 +73,8 @@ The full instructions for Mac, Windows and Linux are in `README.md` inside the d
 
 Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
-- **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, and first drafts of papers and thesis chapters.
-- **Not in Markdown:** theses and papers once they are in their final template, documents that outside co-authors edit in Word, university forms, and slides.
+- **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
+- **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
 We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
@@ -98,6 +98,12 @@ In two columns, the length decides. Up to 3,750 words, the limit of a letter, yo
 
 When a journal, a funding agency or the university has its own template, that template wins. Our figures and tables stay the same.
 
+### Theses
+
+A thesis stays in Markdown until the very end. Each chapter is its own file, and we comment on it on GitHub like on any other document. One command joins the chapters and makes the PDF in the format of Florida Tech: title page, committee page, table of contents, lists of figures and tables, chapters, references and appendices ([example](/assets/pete-style/thesis.pdf)). The same command makes a PDF of a single chapter. We don't use Word for theses.
+
+The format follows the templates of the university library. We have not yet checked it against the official thesis manual, so show your PDF to the Office of Graduate Programs early.
+
 ### What is done for you
 
 - The "Summary" section becomes the abstract.
@@ -108,7 +114,7 @@ When a journal, a funding agency or the university has its own template, that te
 
 ### Download the document kit
 
-**[pete-documents.zip](/assets/pete-style/pete-documents.zip)**: the starter file, the converter, the three examples and the instructions.
+**[pete-documents.zip](/assets/pete-style/pete-documents.zip)**: the starter file, a thesis folder, the converter, the examples and the instructions.
 
 Copy `starter.md`, write in it, and run one command (on Windows, `python` instead of `python3`):
 
