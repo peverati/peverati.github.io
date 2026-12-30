@@ -35,6 +35,24 @@ Coulomb6 has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and
 
 The [one-page rule sheet](/assets/coulomb6/Coulomb6-rules.pdf) has everything.
 
+## The order
+
+Colors, lines and markers are three lists. **Always start at the top of a list and go down, without skipping.** Do not use other colors, dashes or shapes.
+
+| | Color | Line | Marker |
+|---|---|---|---|
+| 1 | black | solid | circle |
+| 2 | cyan | long dashes | square |
+| 3 | wine | short dashes | diamond |
+| 4 | orange | dash-dotted | triangle |
+| 5 | green | dash-dot-dotted | star |
+| 6 | indigo | dotted | × |
+
+- A figure with three curves is black, cyan and wine, never black, green and indigo.
+- An ordered series, such as a set of masses, also starts with black.
+- Something that comes back in another figure of the paper keeps its look there, even if that figure then skips a place.
+- Reference lines, such as zero or a known value, are gray and do not count.
+
 ## The colors
 
 **Where the colors come from.** We developed the six colors for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of red-green color blindness (deuteranopia and protanopia) and blue-yellow color blindness (tritanopia): all six colors remain distinct. In grey print some look alike (cyan and orange; wine, green and indigo), so there the line styles and markers tell the curves apart. We also designed it with ADA accessibility in mind: lines in all six colors have a contrast of at least 3 to 1 with the background, the WCAG 2.1 AA limit for graphics. 
@@ -56,7 +74,7 @@ The light set is for a white background. Cyan and orange are too pale for small 
 
 ![The six markers, filled and open, in the six colors](/assets/coulomb6/markers.png){: width="480"}
 
-Use them in this order: **circle, square, diamond, triangle, star, ×**. The list is separate from the colors. If the marker shows something else, such as the method, start at the top of the list and go down.
+The list of markers is separate from the colors. If the marker shows something else, such as the method, start again at the circle and go down.
 
 - A marker keeps its meaning in every figure of a paper, and the caption says what it is.
 - Filled and open can show a second difference, for example measured and calculated. The × has no open version, so use it last.
