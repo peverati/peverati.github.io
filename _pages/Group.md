@@ -18,10 +18,7 @@ Members of the group start with the [group handbook](/Handbook/).
 
 <a id="open-positions"></a>
 
-> We DO have open positions for both graduate and undergraduate students. If you are a prospective student with a strong background in computational/theoretical chemistry interested in joining the PhD program in chemistry at Florida Tech, feel free to contact Dr. Peverati for details. Also, if you are a local undergraduate in search of a research project, and are interested in both chemistry and programming, please come visit us in OPS 333.
-
-> We DO NOT have open positions for post-docs at the moment.
-
+> We have open positions for graduate and undergraduate students. See [how to join us](/Join/).
 
 ## Group Leader: 
 - Dr. Roberto Peverati - [about](/About/)

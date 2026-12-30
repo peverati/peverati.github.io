@@ -12,6 +12,8 @@ main:
     url: /Publications/
   - title: "About"
     url: /About/
+  - title: "Join us"
+    url: /Join/
   # - title: "About"
   #   url: https://mmistakes.github.io/minimal-mistakes/about/
   # - title: "Sample Posts"

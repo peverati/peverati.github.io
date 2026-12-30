@@ -15,7 +15,7 @@ header:
     - label: "Our research"
       url: "/Research/"
     - label: "Join the group"
-      url: "/Group/#open-positions"
+      url: "/Join/"
 ---
 
 Every chemist draws molecules as atoms at fixed places. Quantum mechanics does not put them there: that picture works because nuclei are much heavier than electrons. **What if they were not?** We make the nuclei lighter in our calculations, one step at a time, and watch the molecule dissolve.
@@ -56,6 +56,6 @@ We also work with experimental groups on light-activated molecules, and on photo
 
 ## Where to go next
 
-- **Future students:** see [who we are and our open positions](/Group/#open-positions), and what we [teach](/Teaching/).
+- **Future students:** see [how to join us](/Join/), [who we are](/Group/) and what we [teach](/Teaching/).
 - **Other scientists:** find our [publications](/Publications/), and our [software and databases](/Software/).
 - **Group members:** start with the [group handbook](/Handbook/).
