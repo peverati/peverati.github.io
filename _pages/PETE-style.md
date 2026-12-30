@@ -12,7 +12,7 @@ header:
 
 # One look for all our documents
 
-PETE-style is the document style of our group. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate. Figures have their own style, called [Coulomb6](/Coulomb6/).
+PETE-style is the document style of our group. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
 
 On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [download](#download-the-document-kit).
 
