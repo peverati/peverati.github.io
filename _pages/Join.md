@@ -19,7 +19,7 @@ We are a small group at Florida Tech, in Melbourne, Florida. We use theory and c
 
 ## Who we are looking for
 
-- **Graduate students** who want to join the chemistry program at Florida Tech, with a strong background in theoretical or computational chemistry.
+- **Graduate students** who want to join the chemistry program at Florida Tech, with a strong background in theoretical or computational chemistry. **Graduate Student Assistantships (GSA) are available in the group.** Write to me for details.
 - **Undergraduates at Florida Tech** who are looking for a research project and like both chemistry and programming.
 
 We have no open positions for postdocs at the moment.
