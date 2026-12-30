@@ -25,7 +25,7 @@ Coulomb6 has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and
 - **Six colors.** Black, cyan, wine, orange, green and indigo stay apart for color-blind readers. There is a second set for dark slides.
 - **Designed with accessibility in mind.** Every color meets the contrast limit for graphics in WCAG 2.1 AA, the standard commonly used for accessibility under the ADA. An accessible figure also needs a short written description.
 - **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
-- **Never color alone.** Each color has its own line style, and there is a list of six markers for points.
+- **Always two differences.** Two series never differ by color alone: the line style or the marker differs too.
 - **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
 - **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
 
@@ -46,8 +46,11 @@ Colors, lines and markers are three lists. **Always start at the top of a list a
 | 3 | wine | short dashes | diamond |
 | 4 | orange | dash-dotted | triangle |
 | 5 | green | dash-dot-dotted | star |
-| 6 | indigo | dotted | × |
+| 6 | indigo | dotted | triangle down |
 
+- Two series always differ in **at least two of the three**: color, line style and marker. Color and line style, or color and marker. The same line style can come back, as long as both the color and the marker differ.
+- Filled and open counts as a difference too. The same color and shape, filled and open, means the same thing in two versions, such as converged and not converged.
+- Colors that follow a color bar show a number, not a series, and do not count.
 - A figure with three curves is black, cyan and wine, never black, green and indigo.
 - An ordered series, such as a set of masses, also starts with black.
 - Something that comes back in another figure of the paper keeps its look there, even if that figure then skips a place.
@@ -77,8 +80,9 @@ The light set is for a white background. Cyan and orange are too pale for small 
 The list of markers is separate from the colors. If the marker shows something else, such as the method, start again at the circle and go down.
 
 - A marker keeps its meaning in every figure of a paper, and the caption says what it is.
-- Filled and open can show a second difference, for example measured and calculated. The × has no open version, so use it last.
-- The sizes differ a little, so that all markers look equally big. Excel draws the star with thin lines.
+- Filled and open can show a second difference, for example measured and calculated.
+- The sizes differ a little, so that all markers look equally big.
+- Excel can fill only the first four markers and has no triangle pointing down. There, use circle, square, diamond and triangle, filled and then open, which gives eight looks. If a figure needs a fifth shape, make it in another program.
 
 ## The sizes
 
@@ -96,7 +100,7 @@ All sizes are for the figure at its printed width. Never scale a figure to fit.
 | Data lines | 1 pt | 1 pt |
 | Axes and ticks | 0.7 pt | 0.6 pt |
 | Tick length | 3.5 pt, outward | the same |
-| Marker width | circle 3.5, square 3.25, diamond 4.2, triangle 3.9, star 6, × 3.6 pt | the same |
+| Marker width | circle 3.5, square 3.25, diamond 4.2, triangle 3.9, star 6, triangle down 3.9 pt | the same |
 | Marker outline | 0.8 pt | the same |
 | Error bars | 0.8 pt, caps 4 pt wide | the same |
 | PNG | 300 dpi | 300 dpi |
