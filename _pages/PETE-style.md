@@ -64,6 +64,28 @@ $$
 
 Only the equations are in LaTeX. The text around them stays in Markdown.
 
+**Equations between double dollar signs are numbered automatically**: (1), (2) and so on, at the right. In a thesis the numbers start with the chapter: (2.1). You never type a number yourself.
+
+**To cite an equation, give it a name.** Write `\label{eq:name}` at the end of the equation, inside the dollar signs. Then write `@eq:name` in the text, where you want the number:
+
+```
+$$
+E_n = -\frac{Z^2}{2n^2} \label{eq:energy}
+$$
+
+Eq. @eq:energy gives the energy of each level.
+```
+
+In the finished document, the last line becomes "Eq. (1) gives the energy of each level." A few things to know:
+
+- The name must start with `eq:`. After that, choose a short word that says what the equation is. Use each name only once.
+- You type "Eq." yourself, and the converter adds the number with its parentheses.
+- To cite two equations, write `Eqs. @eq:energy and @eq:radial`.
+- If you add, move or delete an equation, all the numbers are corrected the next time you run [the converter](#download-the-document-kit).
+- For an equation without a number, write `\notag` at the end of it instead.
+
+GitHub shows the equations, but not their numbers: there you see `@eq:energy` as you typed it. The numbers appear in the PDF, Word, LaTeX and web page versions.
+
 ## References
 {: #citations}
 
@@ -126,9 +148,9 @@ The converter is a small program that turns your Markdown file into a finished d
 
 - It sets the fonts, the spacing, the title and the section titles.
 - It turns the "Summary" section into the abstract.
-- It numbers the figures, tables and citations, and writes the reference list.
+- It numbers the figures, tables, equations and citations, and writes the reference list.
 - For a PDF, it uses the PDF of each figure when there is one, and the PNG otherwise.
-- It moves the LaTeX equations into the document unchanged.
+- It fills in the number wherever you cite an equation.
 
 It never changes your `.md` file.
 
@@ -175,6 +197,7 @@ The look is set at the top of the `.md` file, not in the command: `columns: 2` g
 | "is not a Markdown file I can find" | Check the file name, and that the terminal is in the right folder. |
 | "is not installed, or this terminal cannot find it" | Install the program it names. If you just did, close the terminal and open a new one. |
 | "Reference not found" | The PDF is made, but a citation key is wrong. Compare it with the key in Zotero. |
+| "Equation not found" | You cited an equation with a name that no equation has. Compare it with the name after `\label`. |
 | "Tip: no description yet for" a figure | The document is made. Add the [description](#figures) of that figure. |
 | "File ... not found" | A figure is missing, or its name is different in the text. |
 | "Undefined control sequence" | There is a typing mistake in an equation. The lines below the message show where. |
