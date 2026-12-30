@@ -5,7 +5,9 @@ permalink: /Research/
 author_profile: true
 comments: false
 classes: wide
+description: "How molecules emerge from quantum mechanics, phase transitions in electronic structure, density functional theory, astrochemistry and photochemistry."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---
@@ -40,7 +42,7 @@ Our theoretical starting point for practical calculations is the most widely use
 - **New DFT functionals:** methods for strong correlation (B13 and derived functionals, quantum Monte Carlo extension of strong-correlation functionals), and methods that are more affordable and scale better with system size (orbital-free DFT and molecular-mechanics corrected DFT in affordable basis sets).
 - **Databases and software:** development and analysis of databases with broad chemical purpose, using modern data-science techniques, with a current focus on databases of spin systems. See the [Resources page](/Software/) for the ACCDB and ASCDB web interfaces and our other open-source tools.
 
-![](/assets/images/TheoCompChem.png){: .align-center width="500"}
+![How theory and computers work together: improved theories teach chemistry to the computer, and the computer helps with experimental problems and predicts new chemistry](/assets/images/TheoCompChem.png){: .align-center width="500"}
 
 # Applications and collaborations
 

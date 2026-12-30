@@ -5,7 +5,9 @@ permalink: /About/
 author_profile: true
 comments: false
 classes: wide
+description: "Roberto Peverati, Associate Professor and Chemistry Program Chair at Florida Tech: contact details, career and education."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

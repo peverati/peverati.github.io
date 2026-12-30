@@ -5,7 +5,9 @@ permalink: /PETE-style/
 author_profile: true
 comments: false
 classes: wide
+description: "PETE-style: write reports, papers and theses in Markdown, and turn them into PDF, Word, LaTeX or web pages with one command. Free to download."
 header:
+  og_image: /assets/resources/pete-style.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

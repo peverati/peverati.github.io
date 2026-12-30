@@ -5,7 +5,9 @@ permalink: /Zotero/
 author_profile: true
 comments: false
 classes: wide
+description: "How to collect papers with Zotero and cite them in Markdown documents: a step-by-step guide for a research group."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

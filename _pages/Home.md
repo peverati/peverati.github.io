@@ -1,42 +1,61 @@
 ---
-title:  "Home"
+title: "Where does a molecule begin?"
+seo_title: "Peverati Research Group: theoretical chemistry at Florida Tech"
+description: "The Peverati group at Florida Tech studies how molecules emerge from quantum mechanics, and develops density functionals, databases and software for chemistry."
 layout: archive
 permalink: /
 author_profile: true
 comments: false
+tagline: "We use theory and computers to find out how structure, shape and bonding emerge from quantum mechanics."
 header:
   overlay_image: /assets/images/BG.png
-  overlay_filter: 0.5  
+  overlay_filter: 0.65
+  og_image: /assets/images/preview.png
+  actions:
+    - label: "Our research"
+      url: "/Research/"
+    - label: "Join the group"
+      url: "/Group/#open-positions"
 ---
 
-![](assets/images/PVRT_logo_white.png){: .align-center width="400"}
+Every chemist draws molecules as atoms at fixed places. Quantum mechanics does not put them there: that picture works because nuclei are much heavier than electrons. **What if they were not?** We make the nuclei lighter in our calculations, one step at a time, and watch the molecule dissolve.
 
-# Where does a molecule begin?
+<figure class="home-figure">
+<img class="only-light" src="/assets/images/molecule-light.svg" alt="Line plot. The spread of the distance between the two nuclei, divided by its mean, falls smoothly from 0.52 for positrons to 0.19 for muons and 0.11 for protons.">
+<img class="only-dark" src="/assets/images/molecule-dark.svg" alt="Line plot. The spread of the distance between the two nuclei, divided by its mean, falls smoothly from 0.52 for positrons to 0.19 for muons and 0.11 for protons.">
+<figcaption>A molecule appears. Two equal positive particles of mass <em>M</em> share one electron. The curve shows how much the distance <em>R</em> between them varies, relative to its average. Light particles are spread out like a cloud. Heavy ones settle at a definite distance, and we call that a bond. Data from <a href="https://arxiv.org/abs/2611.28300">our paper</a>.</figcaption>
+</figure>
 
-Our group studies **emergence in molecular systems**: how molecular structure, shape, bonding and spin order arise from the quantum mechanics of nuclei and electrons, and where, as a control parameter is tuned, a system changes its character. We work at the crossroads of **electronic structure theory** (density functional theory and beyond) and the theory of **phase transitions and quantum phase transitions**. Finite molecules have no true phase transitions, only crossovers and sharp thresholds, so the central question is what remains of a transition when the system is a single molecule.
+## What we work on
 
-# Featured research
+<div class="home-cards">
+<div>
+<h3>The emergence of molecules</h3>
+<p>We solve the quantum problem for nuclei and electrons together, and find the masses at which molecular levels appear. Next we ask when a molecule acquires a shape.</p>
+<p><a href="/Research/#mass-as-a-tuning-knob-the-emergence-of-molecular-structure">More about emergence</a></p>
+</div>
+<div>
+<h3>Phase transitions in molecules</h3>
+<p>Approximate methods change abruptly where the exact answer changes smoothly. We study what these jumps mean, and what they say about the methods chemists use every day.</p>
+<p><a href="/Research/#phase-transitions-in-electronic-structure">More about phase transitions</a></p>
+</div>
+<div>
+<h3>Density functional theory</h3>
+<p>We develop and test affordable methods for difficult cases, such as stretched bonds, transition metals and spin states, and we share the databases and software.</p>
+<p><a href="/Research/#density-functional-theory-and-strong-correlation">More about density functionals</a></p>
+</div>
+</div>
 
-## Mass as a tuning knob: the emergence of molecular structure
-The Born-Oppenheimer approximation, which treats nuclei as infinitely heavy, underlies the very concept of molecular structure. We turn the nuclear mass into a tuning parameter and solve the quantum problem exactly, to see how a molecule appears as the mass of its nuclei increases.
+We also work with experimental groups on light-activated molecules, and on photosynthesis on other worlds. See [all our research](/Research/).
 
-- For the three-particle family {X<sup>+</sup>,X<sup>+</sup>,e<sup>-</sup>} we computed the threshold masses of all 23 excited levels bound below a mass ratio of 100, with certified upper bounds.
-- The Born-Oppenheimer picture orders the spectrum correctly but shifts every threshold by a nearly constant, calculable amount, which a parameter-free theory explains and predicts.
-- The ground state changes character gradually, over a crossover 2.3 decades wide in mass, while the thresholds at which rotational and vibrational levels bind are sharp.
-- We are extending the program to larger families, to ask when a molecule acquires a shape.
+## News
 
-Read the paper: [*Where does a molecule begin?* (arXiv:2611.28300)](https://arxiv.org/abs/2611.28300), submitted to Phys. Chem. Chem. Phys.
+- **December 2026.** [PETE-style](/PETE-style/) and [Coulomb6](/Coulomb6/), our styles for documents and figures, are free to download.
+- **November 2026.** New preprint: [*Where does a molecule begin?*](https://arxiv.org/abs/2611.28300), with [all code and data](https://github.com/peverati/threebody-threshold-masses).
+- **November 2026.** [IQMolX](https://github.com/peverati/IQmolX), our version of the IQmol molecular viewer with xtb calculations built in, is ready to install.
 
-## Phase transitions in electronic structure
-Mean-field theories such as Hartree-Fock have genuine non-analytic points, for instance the Coulson-Fischer point where a symmetry-broken solution appears, while the exact solution of the same finite system only crosses over smoothly. We are asking how the two are related for molecules, and what this tells us about the limits and the reliability of the approximate methods used every day in chemistry.
+## Where to go next
 
-## Density functional theory for strongly correlated and spin systems
-We develop affordable density functionals for systems where electrons are strongly correlated, such as stretched bonds and transition-metal dimers, and we study the spin states of large molecules of biological relevance. We build the databases and software that make such methods testable, including [ACCDB and ASCDB](/Software/).
-
-[More on the Research page](/Research/){: .btn .btn--primary}
-[Publications](/Publications/){: .btn .btn--primary}
-[Software and resources](/Software/){: .btn .btn--primary}
-
-# Collaborations and applications
-
-We collaborate with experimental groups at Florida Tech on the mechanisms of photochemical reactions, for example photo-responsive molecules that release or bind species on demand, and with Dr. Manasvi Lingam on astrochemistry, modeling the photopigments that could power photosynthesis on other worlds. See the [Research page](/Research/) for details.
+- **Future students:** see [who we are and our open positions](/Group/#open-positions), and what we [teach](/Teaching/).
+- **Other scientists:** find our [publications](/Publications/), and our [software and databases](/Software/).
+- **Group members:** start with the [group handbook](/Handbook/).

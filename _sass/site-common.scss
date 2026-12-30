@@ -1,0 +1,33 @@
+/* White text on the primary buttons: contrast 4.6 to 1 (WCAG AA needs 4.5) */
+.btn--primary,
+.btn--primary:visited {
+  background-color: #e31262;
+}
+
+.btn--primary:hover {
+  background-color: #b60e4e;
+}
+
+/* long code lines wrap, so no code box needs sideways scrolling (which the keyboard cannot reach) */
+pre, pre.highlight, .highlight pre, pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* home page */
+.home-figure { display: block; margin: 1.5em auto; max-width: 640px; }
+.home-figure img { width: 100%; }
+.home-figure figcaption { font-family: inherit; font-size: 0.8em; }
+.home-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(13em, 1fr)); gap: 0 1.5em; }
+.home-cards h3 { margin-top: 0.5em; }
+.home-cards p { font-size: 0.85em; }
+
+/* button for the light and dark version */
+.masthead__menu { display: flex; align-items: center; }
+.masthead__menu .greedy-nav { flex: 1 1 auto; min-width: 0; }
+.color-toggle { flex: none; width: 44px; height: 44px; margin-left: 0.25em; padding: 0; border: 0; background: transparent; color: inherit; font-size: 1.1rem; cursor: pointer; }
+.color-toggle[hidden] { display: none; }
+.color-toggle:focus-visible { outline: 3px solid currentColor; outline-offset: -4px; }
+
+/* no moving parts for readers who asked their computer for less motion */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; } }
+
+/* pages appear at once, without the fade-in of the theme */
+#main, .page__hero, .page__hero--overlay, .page__footer, .initial-content, .masthead { animation: none; -webkit-animation: none; }

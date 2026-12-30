@@ -5,7 +5,7 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.title }} home"></a>
+          <a class="site-logo" href="{{ '/' | relative_url }}"><img class="only-dark" src="{{ logo_path | relative_url }}" alt="{{ site.title }} home"><img class="only-light" src="{{ '/assets/images/PVRT_logo_black.png' | relative_url }}" alt="{{ site.title }} home"></a>
         {% endunless %}
         {% assign shown_title = site.masthead_title | default: site.title | strip %}
         <a class="site-title" href="{{ '/' | relative_url }}"{% if shown_title == empty and site.subtitle == nil %} aria-hidden="true" tabindex="-1"{% endif %}>
@@ -33,6 +33,7 @@
         </button>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <button class="color-toggle" id="color-toggle" type="button" hidden><i class="fas fa-fw fa-adjust" aria-hidden="true"></i><span class="visually-hidden">Switch colors</span></button>
     </div>
   </div>
 </div>

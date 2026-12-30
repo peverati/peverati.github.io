@@ -5,7 +5,9 @@ permalink: /Publications/
 author_profile: true
 comments: false
 classes: wide
+description: "All publications of Roberto Peverati and the Peverati group, with links to journals, free preprints and data."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---
@@ -33,7 +35,7 @@ And below is a list of all publications, in reverse chronological order (most re
 1. Morgante, P.; Deluca, C.; Jones, T.E.; Aldrich, G.J.; Takenaka, N.; Peverati, R. "Steps toward Rationalization of the Enantiomeric Excess of the Sakurai–Hosomi–Denmark Allylation Catalyzed by Biisoquinoline N,N’-Dioxides Using Computations" Catalysts 2021, 11, 1487. [![DOI:10.3390/catal11121487](https://img.shields.io/badge/DOI-10.3390/catal11121487-green)](https://doi.org/10.3390/catal11121487)
 [![github](https://img.shields.io/badge/github-lightgrey?style=flat&logo=github)](https://github.com/peverati/biisoquinoline_catalysts_2021){:target="_blank"}
 1. Sun, S.; Xu, C.; Jarvis, J.; Nader, P.; Naumann, B.; Soliven, A.; Peverati, R.; Takenaka, N. "Evaluation of 3,3'-Triazolyl Biisoquinoline N,N'-Dioxide Catalysts for Asymmetric Hydrosilylation of Hydrazones with Trichlorosilane" Catalysts 2021, 11, 1103. [![DOI:10.3390/catal11091103](https://img.shields.io/badge/DOI-10.3390/catal11091103-green)](https://doi.org/10.3390/catal11091103){:target="_blank"}
-1. Epifanovsky, E.; Gilbert, A. T. B.; Feng, X.; Lee, J.; Mao, Y.; Mardirossian, N.; et al. (including Peverati, R.); "Software for the Frontiers of Quantum Chemistry: An Overview of Developments in the Q-Chem 5 Package" J. Chem. Phys. 2021, 155 (8), 084801. [![DOI:10.1016/j.tetlet.2021.153338](https://img.shields.io/badge/DOI-10.1063/5.0055522-990033)](https://doi.org/10.1063/5.0055522){:target="_blank"}
+1. Epifanovsky, E.; Gilbert, A. T. B.; Feng, X.; Lee, J.; Mao, Y.; Mardirossian, N.; et al. (including Peverati, R.); "Software for the Frontiers of Quantum Chemistry: An Overview of Developments in the Q-Chem 5 Package" J. Chem. Phys. 2021, 155 (8), 084801. [![DOI:10.1063/5.0055522](https://img.shields.io/badge/DOI-10.1063/5.0055522-990033)](https://doi.org/10.1063/5.0055522){:target="_blank"}
 1. Sun, S.; Reep, C.; Zhang, C.; Captain, B.; Peverati, R.; Takenaka, N.; "Design and synthesis of 3,3’-triazolyl biisoquinoline N,N’-dioxides via Hiyama cross-coupling of 4-trimethylsilyl-1,2,3-triazoles", Tetrahedron Lett., 2021, 81, 153338.[![DOI:10.1016/j.tetlet.2021.153338](https://img.shields.io/badge/DOI-10.1016/j.tetlet.2021.153338-990033)](https://doi.org/10.1016/j.tetlet.2021.153338){:target="_blank"}
 1. Morgante, P.; Guruge, C.; Ouedraogo, Y.P.; Nesnas, N.; Peverati, R.; "Competition between cyclization and unusual Norrish type I and type II nitro-acyl migration pathways in the photouncaging of 1-acyl-7-nitroindoline revealed by computations", Sci. Rep. 2021, 11, 1396 [![DOI:10.1038/s41598-020-79701-4](https://img.shields.io/badge/DOI-10.1038/s41598.020.79701.4-green)](https://doi.org/10.1038/s41598-020-79701-4){:target="_blank"}
 [![github](https://img.shields.io/badge/github-lightgrey?style=flat&logo=github)](https://github.com/peverati/MDNI-MNI_Uncaging_Mechanism){:target="_blank"} 

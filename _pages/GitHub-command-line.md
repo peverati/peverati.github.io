@@ -5,7 +5,9 @@ permalink: /GitHub-command-line/
 author_profile: true
 comments: false
 classes: wide
+description: "How to use Git and GitHub from the command line: an optional guide for members of the Peverati group."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

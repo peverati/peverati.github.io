@@ -5,7 +5,9 @@ permalink: /GitHub/
 author_profile: true
 comments: false
 classes: wide
+description: "A step-by-step guide to writing, sharing and commenting on documents with Markdown and GitHub, for a research group."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

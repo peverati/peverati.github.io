@@ -5,7 +5,9 @@ permalink: /Coulomb6/
 author_profile: true
 comments: false
 classes: wide
+description: "Coulomb6: six colors for scientific figures that work for color-blind readers, with line styles, markers and free settings for matplotlib, gnuplot, R, LaTeX, Excel and more."
 header:
+  og_image: /assets/resources/coulomb6.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

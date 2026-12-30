@@ -1,0 +1,11 @@
+---
+# light version of main.scss
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/light"; // skin
+@import "minimal-mistakes"; // main partials
+@import "site-common"; // our own styles, shared by the dark and the light version
+
+.only-dark { display: none !important; }

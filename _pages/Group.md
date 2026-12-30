@@ -5,12 +5,18 @@ permalink: /Group/
 author_profile: true
 comments: false
 classes: wide
+description: "The people of the Peverati group at Florida Tech, and open positions for graduate and undergraduate students in theoretical and computational chemistry."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---
 
 # People:
+
+Members of the group start with the [group handbook](/Handbook/).
+
+<a id="open-positions"></a>
 
 > We DO have open positions for both graduate and undergraduate students. If you are a prospective student with a strong background in computational/theoretical chemistry interested in joining the PhD program in chemistry at Florida Tech, feel free to contact Dr. Peverati for details. Also, if you are a local undergraduate in search of a research project, and are interested in both chemistry and programming, please come visit us in OPS 333.
 

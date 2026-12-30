@@ -5,7 +5,9 @@ permalink: /Teaching/
 author_profile: true
 comments: false
 classes: wide
+description: "Physical chemistry courses taught by Roberto Peverati at Florida Tech, with office hours and contacts."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---

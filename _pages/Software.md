@@ -5,7 +5,9 @@ permalink: /Software/
 author_profile: true
 comments: false
 classes: wide
+description: "Free software, chemistry databases, styles and guides from the Peverati group, including ACCDB, ASCDB, IQMolX, PETE-style and Coulomb6."
 header:
+  og_image: /assets/images/preview.png
   overlay_image: /assets/images/BG.png
   overlay_filter: 0.5  
 ---
@@ -101,7 +103,7 @@ Textbooks and course material are on the [Teaching page](/Teaching/).
 
 ## For group members
 
-Start with [PETE-style](/PETE-style/), the [GitHub guide](/GitHub/) and the [Zotero guide](/Zotero/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
+Start with the [group handbook](/Handbook/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
 
 ## Licenses
 
