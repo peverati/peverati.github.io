@@ -6,3 +6,13 @@
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* White text on the primary buttons: contrast 4.6 to 1 (WCAG AA needs 4.5) */
+.btn--primary,
+.btn--primary:visited {
+  background-color: #e31262;
+}
+
+.btn--primary:hover {
+  background-color: #b60e4e;
+}

@@ -23,6 +23,7 @@ Coulomb6 has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and
 ## The idea
 
 - **Six colors.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
+- **Designed with accessibility in mind.** Every color meets the contrast limit for graphics in WCAG 2.1 AA, the standard commonly used for accessibility under the ADA. An accessible figure also needs a short written description.
 - **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
 - **Never color alone.** Each color has its own line style.
 - **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
@@ -36,18 +37,18 @@ The [one-page rule sheet](/assets/coulomb6/Coulomb6-rules.pdf) has everything.
 
 ## The colors
 
-**Where the colors come from.** We developed the six colors for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
+**Where the colors come from.** We developed the six colors for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of red-green color blindness (deuteranopia and protanopia) and blue-yellow color blindness (tritanopia), and in grey print: all six colors remain distinct. We also designed it with ADA accessibility in mind: lines in all six colors have a contrast of at least 3 to 1 with the background, the WCAG 2.1 AA limit for graphics. As another safeguard, each color has its own line style.
 
 | | Light | Dark slides | Line |
 |---|---|---|---|
 | Black | `#000000` | `#E6E4DF` | solid |
-| Cyan | `#10C4E0` | `#10C4E0` | long dashes |
-| Wine | `#96223E` | `#E0708C` | short dashes |
-| Orange | `#F55904` | `#FF7D38` | dash-dotted |
+| Cyan | `#0DA1B9` | `#10C4E0` | long dashes |
+| Wine | `#7B1C33` | `#E0708C` | short dashes |
+| Orange | `#CD4B03` | `#FF7D38` | dash-dotted |
 | Purple | `#420874` | `#9761B3` | dash-dot-dotted |
-| Violet | `#6A50FE` | `#9585FF` | dotted |
+| Violet | `#5741D0` | `#9585FF` | dotted |
 
-The dark background is `#17171A`. The dark set is made for screens, not for grey print.
+The light set is for a white background. Cyan is too pale for small text, so write labels in one of the other colors. The dark background is `#17171A`. The dark set is made for screens, not for grey print.
 
 ![The same figure for a dark slide](/assets/coulomb6/example-dark.png){: width="480"}
 
