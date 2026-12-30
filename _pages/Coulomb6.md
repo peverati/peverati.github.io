@@ -88,22 +88,24 @@ The list of markers is separate from the colors. If the marker shows something e
 
 All sizes are for the figure at its printed width. Never scale a figure to fit.
 
-| | Default | Physical Review |
-|---|---|---|
-| One column | 3.4 in | 3.375 in |
-| Full width | 7.0 in | 7.0 in |
-| Font | STIX | Computer Modern |
-| Axis labels | 9 pt | 8 pt |
-| Tick numbers | 8 pt | 7 pt |
-| Legend | 7.5 pt | 6.5 pt |
-| Panel letters | 10 pt, bold | 10 pt, bold |
-| Data lines | 1 pt | 1 pt |
-| Axes and ticks | 0.7 pt | 0.6 pt |
-| Tick length | 3.5 pt, outward | the same |
-| Marker width | circle 3.5, square 3.25, diamond 4.2, triangle 3.9, star 6, triangle down 3.9 pt | the same |
-| Marker outline | 0.8 pt | the same |
-| Error bars | 0.8 pt, caps 4 pt wide | the same |
-| PNG | 300 dpi | 300 dpi |
+These are our defaults. If a journal has its own template or instructions, those overrule them.
+
+| | Size |
+|---|---|
+| One column | 3.4 in |
+| Full width | 7.0 in |
+| Font | STIX |
+| Axis labels | 9 pt |
+| Tick numbers | 8 pt |
+| Legend | 7.5 pt |
+| Panel letters | 10 pt, bold |
+| Data lines | 1 pt |
+| Axes and ticks | 0.7 pt |
+| Tick length | 3.5 pt, outward |
+| Marker width | circle 3.5, square 3.25, diamond 4.2, triangle 3.9, star 6, triangle down 3.9 pt |
+| Marker outline | 0.8 pt |
+| Error bars | 0.8 pt, caps 4 pt wide |
+| PNG | 300 dpi |
 
 The files set these for you where the program allows it.
 
