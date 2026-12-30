@@ -73,6 +73,7 @@ Reference data for testing and developing electronic structure methods.
 
 - **[SB-DFT Primer](https://peverati.github.io/sb-dft_primer)** (2026): an introduction to density functional theory and symmetry breaking, for new members of the group.
 - **[GitHub for the group](/GitHub/)** (2026): how we write, share and comment on documents. There is also an optional guide to [GitHub from the command line](/GitHub-command-line/).
+- **[Zotero for the group](/Zotero/)** (2026): how we collect papers and cite them in our documents.
 - **[The Devil in the Details](https://github.com/peverati/Devil_DFT_Tutorial_IJQC_2020)** (2020): files for our tutorial review on the overlooked choices in density functional calculations.
 
 Textbooks and course material are on the [Teaching page](/Teaching/).
@@ -84,7 +85,7 @@ Textbooks and course material are on the [Teaching page](/Teaching/).
 
 ## For group members
 
-Start with the [GitHub guide](/GitHub/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
+Start with the [GitHub guide](/GitHub/) and the [Zotero guide](/Zotero/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
 
 ## Licenses
 

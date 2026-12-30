@@ -57,9 +57,9 @@ The equation is 100 years old [@schrodinger1926].
 Others have solved it since [@kolos1964; @pachucki2016].
 ```
 
-To set it up:
+To set it up (the [Zotero guide](/Zotero/) explains each step):
 
-1. Install the free [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin in Zotero. It gives each paper its key.
+1. Install the free [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin in Zotero, and set its key formula to `auth.lower + year`. It gives each paper its key.
 2. In Zotero, make a collection for your document. Right-click it, choose Export Collection, then the format Better BibTeX, and tick "Keep updated", so new papers are added to the file by themselves.
 3. Save it as `references.bib`, next to your document.
 4. Write `bibliography: references.bib` at the top of the document, and `# References` as the last title. Both are already in the starter file.
