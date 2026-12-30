@@ -70,6 +70,18 @@ Do this at least once each working day. Notes go straight in like this. Only doc
 5. Fix the text on the same branch, commit and push. The pull request updates by itself. Answer each comment, even if only with "done".
 6. When we are both happy, click Merge pull request. The document is now part of your main folder. In GitHub Desktop, switch back to the `main` branch and pull.
 
+## Two people, one document
+
+You and I, or you and a co-author, can work on the same file. GitHub puts the changes together by itself when they are in different paragraphs. It cannot do it when two people change the same paragraph: that is a conflict, and somebody has to choose.
+
+- **Each document has one owner**, normally you. The owner writes the text and answers the comments.
+- **I mostly comment.** Sometimes I suggest new words in the pull request. If you agree, click Commit suggestion, then pull.
+- **If I edit the file myself, I tell you first.** Don't change it until I say I am done, then pull.
+- **With a co-author, divide the work by section**, and say who has which one.
+- **Pull before you write, and push when you stop.** Short turns make conflicts rare.
+- **References have one owner too.** The [Zotero guide](/Zotero/#when-two-people-work-on-the-same-document) explains how to add a paper to somebody else's document.
+- **Don't commit the PDF while you are still writing.** Each of us makes it from the same files and gets the same result.
+
 ## Writing in Markdown
 
 Our [rule](/PETE-style/#documents) is that internal documents are written in Markdown. This is nearly all you need:

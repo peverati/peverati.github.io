@@ -32,6 +32,8 @@ This guide is for the students in our group. Zotero is a free program that keeps
 
 ## Set up once
 
+Each student has their own Zotero, with their own account and library, on their own computer. It takes about 15 minutes.
+
 1. Install [Zotero](https://www.zotero.org/download/) and, from the same page, the Zotero Connector for your browser. For Safari, it comes with Zotero: turn it on in Safari's settings, under Extensions.
 2. Make a free account on [zotero.org](https://www.zotero.org) and sign in to it in Zotero's settings, so your library is also saved online. The details of your papers have no limit. For PDFs, 300 MB are free, so keep a backup of your computer too.
 3. Download the plugin [Better BibTeX](https://retorque.re/zotero-better-bibtex/installation/), which gives each paper its key. It is a file that ends in `.xpi`. In Firefox, right-click the link and save the file.
@@ -43,6 +45,10 @@ auth.lower + year
 ```
 
 This gives short keys: the last name of the first author and the year. A second paper with the same name and year gets a letter, as in `schrodinger1926a`. Do this step before you add papers. If you already have some, select them, right-click, and choose Better BibTeX > Regenerate BibTeX key (some versions call it Refresh).
+
+**Test it.** Click Add Item by Identifier (the magic wand), paste `10.1080/00018737600101352` and press Enter. A paper by Woolley appears, and its key should be `woolley1976`. If the key is much longer, the formula in step 5 is not set.
+
+**On a second computer,** repeat steps 1 to 5. After you sign in, your library comes back by itself. The automatic update of `references.bib` does not, so export the collection again if you want to add papers from there.
 
 ## Add a paper
 
@@ -70,19 +76,56 @@ That is all. The converter adds the numbers and writes the reference list. When 
 
 If you work with [GitHub](/GitHub/), commit `references.bib` together with your document. Don't put the PDFs of papers in the repository: most are under copyright, and they belong in Zotero.
 
+## What happens when you make the PDF
+
+The converter does not use Zotero. It reads three things in the folder of the document:
+
+| File | What it gives |
+|---|---|
+| the `.md` file | the text, the equations and the citation keys |
+| `references.bib` | the details of each paper |
+| `figures` | the figures |
+
+It finds each key in `references.bib`, numbers the citations, writes the list and makes the PDF. This means:
+
+- **It works on every computer that has the [document kit](/PETE-style/#download-the-document-kit).** I can make the PDF of your report without having your papers in my Zotero.
+- **Everyone gets the same document**, with the same numbers and the same list, as long as we have the same files and the same version of the kit.
+- **All three must be on GitHub.** If you forget `references.bib`, the PDF works on your computer and shows question marks on mine.
+- **Don't commit the PDF while you are still writing.** Everyone makes their own, and it is out of date after the next change. Commit only the final one.
+
+## When two people work on the same document
+
+This is the normal case: you write, and I or a co-author make changes. For the text, see [Two people, one document](/GitHub/#two-people-one-document) in the GitHub guide. For the references, there is one rule:
+
+> Each document has one owner of `references.bib`, normally the student. Only the owner's Zotero writes this file.
+
+Zotero writes the whole file again each time. If two people export to it, the second one erases the papers of the first, or GitHub reports a conflict. Our keys can also differ: the same paper may be `smith2020` in your library and `smith2020a` in mine.
+
+**To add a paper to somebody else's document:**
+
+1. Put a comment in the pull request with its DOI and the place where it should go.
+2. The owner adds it to the collection in Zotero. `references.bib` is updated by itself.
+3. The owner writes the key in the text, and commits both files.
+
+**For a big paper with several authors**, we can share a collection instead. In Zotero, choose File > New Library > New Group and make it private. Everyone adds papers there, and everyone sees the same list. Still only one person exports `references.bib` from it. PDFs in a group use the storage of the person who made it, so turn file storage off if you don't need it.
+
+**If `references.bib` has a conflict,** don't repair it by hand. The owner adds the missing papers to Zotero, exports the collection again over the old file, and commits.
+
 ## If something goes wrong
 
 | Problem | What to do |
 |---|---|
 | "Reference not found" when you make the PDF | The key is misspelled, or the paper is not in the collection. |
 | A key looks strange or has no year | The author or the year is missing. Fix the details, then right-click the paper and choose Better BibTeX > Regenerate BibTeX key. |
+| It works on your computer but not on mine | `references.bib` or a figure is not on GitHub. Commit and push it. |
 | A new paper is not in `references.bib` | Check that it is in the right collection. If it is, export the collection again. |
 | A key changed | Use the new key in your text, and make the PDF again to find the ones you missed. |
 
-## Three rules
+## Four rules
 
 1. Never type a reference by hand, and never edit `references.bib`. Fix the details in Zotero.
-2. Save a paper when you open it, not when you need it.
-3. Only cite papers you have read.
+2. One owner of `references.bib` for each document.
+3. Save a paper when you open it, not when you need it.
+4. Only cite papers you have read.
 
 If you are stuck, [write to me](mailto:rpeverati@fit.edu) or ask in the group.
