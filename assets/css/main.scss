@@ -16,3 +16,6 @@
 .btn--primary:hover {
   background-color: #b60e4e;
 }
+
+/* long code lines wrap, so no code box needs sideways scrolling (which the keyboard cannot reach) */
+pre, pre.highlight, .highlight pre, pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
