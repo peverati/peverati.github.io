@@ -18,7 +18,7 @@ On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations
 
 ## The rule
 
-> Internal documents in the group are written in Markdown. The `.md` file is the original. PDF, Word and LaTeX versions are made from it and never edited by hand.
+> Internal documents in the group are written in Markdown. The `.md` file is the original. PDF, Word, LaTeX and web page versions are made from it and never edited by hand.
 
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
 - **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
@@ -39,6 +39,14 @@ We share the files and comment on them on GitHub. The [GitHub guide for the grou
 ```
 
 The text in square brackets is the caption, and the part in parentheses is the file. Always write the name of the PNG, because GitHub cannot show a PDF inside the text. The converter uses the PDF for the final document when there is one, and numbers the figure for you. In a thesis chapter, write `../figures/` instead of `figures/`.
+
+**Describe each figure for people who cannot see it.** Write the description after the file name. Screen readers read it aloud in the Word file and on the web page. GitHub shows it as normal text next to the figure:
+
+```
+![Energy levels of the hydrogen atom.](figures/energies.png){alt="Line plot. The energy rises from −0.5 hartree at n = 1 and levels off toward zero."}
+```
+
+Write one to three sentences: the kind of plot, what is plotted, and the main result. Don't repeat the caption. The converter reminds you when a description is missing. The PDF does not carry the descriptions yet, so send the web page or the Word file to someone who uses a screen reader.
 
 **It is better to always save both.** Journals prefer PDF for line plots, it stays sharp at any size, and a figure from a report often ends up in a paper or a thesis. **Only for internal reports, PNG alone is allowed**, with 300 dpi or more. When you change a figure, save both files again, or the old PDF will end up in your document.
 
@@ -123,7 +131,7 @@ Copy `starter.md`, write in it, and run one command (on Windows, `python` instea
 python3 ~/pete-documents/convert.py report.md
 ```
 
-This makes `report.pdf`. Add `word`, `latex` or `all` at the end for the other formats. You need Python, [Pandoc](https://pandoc.org/installing.html) and, for PDFs, LaTeX.
+This makes `report.pdf`. Add `word`, `latex`, `web` or `all` at the end for the other formats. `web` makes one `.html` file with the figures inside, which opens in any browser and is the easiest version to read with a screen reader. You need Python, [Pandoc](https://pandoc.org/installing.html) and, for PDFs, LaTeX.
 
 The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
 

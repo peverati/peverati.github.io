@@ -22,10 +22,10 @@ Coulomb6 has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and
 
 ## The idea
 
-- **Six colors.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
+- **Six colors.** Black, cyan, wine, orange, green and indigo stay apart for color-blind readers. There is a second set for dark slides.
 - **Designed with accessibility in mind.** Every color meets the contrast limit for graphics in WCAG 2.1 AA, the standard commonly used for accessibility under the ADA. An accessible figure also needs a short written description.
 - **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
-- **Never color alone.** Each color has its own line style.
+- **Never color alone.** Each color has its own line style, and there is a list of six markers for points.
 - **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
 - **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
 
@@ -37,20 +37,53 @@ The [one-page rule sheet](/assets/coulomb6/Coulomb6-rules.pdf) has everything.
 
 ## The colors
 
-**Where the colors come from.** We developed the six colors for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of red-green color blindness (deuteranopia and protanopia) and blue-yellow color blindness (tritanopia), and in grey print: all six colors remain distinct. We also designed it with ADA accessibility in mind: lines in all six colors have a contrast of at least 3 to 1 with the background, the WCAG 2.1 AA limit for graphics. As another safeguard, each color has its own line style.
+**Where the colors come from.** We developed the six colors for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of red-green color blindness (deuteranopia and protanopia) and blue-yellow color blindness (tritanopia): all six colors remain distinct. In grey print some look alike (cyan and orange; wine, green and indigo), so there the line styles and markers tell the curves apart. We also designed it with ADA accessibility in mind: lines in all six colors have a contrast of at least 3 to 1 with the background, the WCAG 2.1 AA limit for graphics. 
 
 | | Light | Dark slides | Line |
 |---|---|---|---|
 | Black | `#000000` | `#E6E4DF` | solid |
-| Cyan | `#0DA1B9` | `#10C4E0` | long dashes |
-| Wine | `#7B1C33` | `#E0708C` | short dashes |
-| Orange | `#CD4B03` | `#FF7D38` | dash-dotted |
-| Purple | `#420874` | `#9761B3` | dash-dot-dotted |
-| Violet | `#5741D0` | `#9585FF` | dotted |
+| Cyan | `#138EBD` | `#2FDBFE` | long dashes |
+| Wine | `#8A010E` | `#E92698` | short dashes |
+| Orange | `#F26B06` | `#F4A231` | dash-dotted |
+| Green | `#2C6C53` | `#367F2C` | dash-dot-dotted |
+| Indigo | `#4600FD` | `#6686FF` | dotted |
 
-The light set is for a white background. Cyan is too pale for small text, so write labels in one of the other colors. The dark background is `#17171A`. The dark set is made for screens, not for grey print.
+The light set is for a white background. Cyan and orange are too pale for small text, so write labels in one of the other colors. The dark background is `#17171A`. The dark set is made for screens, not for grey print.
 
 ![The same figure for a dark slide](/assets/coulomb6/example-dark.png){: width="480"}
+
+## The markers
+
+![The six markers, filled and open, in the six colors](/assets/coulomb6/markers.png){: width="480"}
+
+Use them in this order: **circle, square, diamond, triangle, star, ×**. The list is separate from the colors. If the marker shows something else, such as the method, start at the top of the list and go down.
+
+- A marker keeps its meaning in every figure of a paper, and the caption says what it is.
+- Filled and open can show a second difference, for example measured and calculated. The × has no open version, so use it last.
+- The sizes differ a little, so that all markers look equally big. Excel draws the star with thin lines.
+
+## The sizes
+
+All sizes are for the figure at its printed width. Never scale a figure to fit.
+
+| | Default | Physical Review |
+|---|---|---|
+| One column | 3.4 in | 3.375 in |
+| Full width | 7.0 in | 7.0 in |
+| Font | STIX | Computer Modern |
+| Axis labels | 9 pt | 8 pt |
+| Tick numbers | 8 pt | 7 pt |
+| Legend | 7.5 pt | 6.5 pt |
+| Panel letters | 10 pt, bold | 10 pt, bold |
+| Data lines | 1 pt | 1 pt |
+| Axes and ticks | 0.7 pt | 0.6 pt |
+| Tick length | 3.5 pt, outward | the same |
+| Marker width | circle 3.5, square 3.25, diamond 4.2, triangle 3.9, star 6, × 3.6 pt | the same |
+| Marker outline | 0.8 pt | the same |
+| Error bars | 0.8 pt, caps 4 pt wide | the same |
+| PNG | 300 dpi | 300 dpi |
+
+The files set these for you where the program allows it.
 
 ## Download
 
