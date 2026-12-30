@@ -16,12 +16,12 @@ Software, databases, styles and guides from our group. Our own work is free to d
 
 <div class="feature__wrapper">
 <div class="feature__item"><div class="archive__item">
-<div class="archive__item-teaser"><img src="/assets/resources/pete-style.png" alt="A figure in PETE-style"></div>
+<div class="archive__item-teaser"><img src="/assets/resources/coulomb6.png" alt="A figure in Coulomb6"></div>
 <div class="archive__item-body">
-<h3 class="archive__item-title">PETE-style</h3>
+<h3 class="archive__item-title">Coulomb6</h3>
 <p class="page__meta">December 2026</p>
-<div class="archive__item-excerpt"><p>One look for all our documents and figures: a kit that turns Markdown into PDF, Word and LaTeX, settings for matplotlib, gnuplot, R, LaTeX and more, and six colors that work for color-blind readers.</p></div>
-<p><a href="/PETE-style/" class="btn btn--primary btn--small">Open</a></p>
+<div class="archive__item-excerpt"><p>One look for all our figures: six colors that work for color-blind readers, each with its own line style, and settings for matplotlib, gnuplot, R, LaTeX and more.</p></div>
+<p><a href="/Coulomb6/" class="btn btn--primary btn--small">Open</a></p>
 </div></div></div>
 <div class="feature__item"><div class="archive__item">
 <div class="archive__item-teaser"><img src="/assets/resources/threshold-masses.png" alt="Bound levels and threshold masses"></div>
@@ -72,6 +72,7 @@ Reference data for testing and developing electronic structure methods.
 ## Guides
 
 - **[SB-DFT Primer](https://peverati.github.io/sb-dft_primer)** (2026): an introduction to density functional theory and symmetry breaking, for new members of the group.
+- **[PETE-style](/PETE-style/)** (2026): how our documents look, with a kit that turns Markdown into PDF, Word and LaTeX.
 - **[GitHub for the group](/GitHub/)** (2026): how we write, share and comment on documents. There is also an optional guide to [GitHub from the command line](/GitHub-command-line/).
 - **[Zotero for the group](/Zotero/)** (2026): how we collect papers and cite them in our documents.
 - **[The Devil in the Details](https://github.com/peverati/Devil_DFT_Tutorial_IJQC_2020)** (2020): files for our tutorial review on the overlooked choices in density functional calculations.
@@ -85,8 +86,8 @@ Textbooks and course material are on the [Teaching page](/Teaching/).
 
 ## For group members
 
-Start with the [GitHub guide](/GitHub/) and the [Zotero guide](/Zotero/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
+Start with [PETE-style](/PETE-style/), the [GitHub guide](/GitHub/) and the [Zotero guide](/Zotero/), then join us at [PVRT-Research on GitHub](https://github.com/PVRT-Research).
 
 ## Licenses
 
-The databases, IQMolX and QMC-SW use the GNU GPL. PETE-style and the threshold-mass code use the MIT license, and the threshold-mass data CC BY 4.0. If you use our work in a paper, please cite the paper that goes with it.
+The databases, IQMolX and QMC-SW use the GNU GPL. PETE-style, Coulomb6 and the threshold-mass code use the MIT license, and the threshold-mass data CC BY 4.0. If you use our work in a paper, please cite the paper that goes with it.

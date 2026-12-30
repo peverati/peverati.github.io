@@ -10,18 +10,13 @@ header:
   overlay_filter: 0.5  
 ---
 
-# One look for all our documents and figures
+# One look for all our documents
 
-PETE-style is the style of our group, for [documents](#documents) and for the [figures](#figures) in them. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
+PETE-style is the document style of our group. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate. Figures have their own style, called [Coulomb6](/Coulomb6/).
 
-On this page:
+On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [download](#download-the-document-kit).
 
-- **[Documents](#documents):** [the rule](#the-rule), [figures](#figures-in-documents), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [download](#download-the-document-kit)
-- **[Figure style](#figures):** [the idea](#the-idea), [the colors](#the-colors), [download](#download-the-figure-style)
-
-## Documents
-
-### The rule
+## The rule
 
 > Internal documents in the group are written in Markdown. The `.md` file is the original. PDF, Word and LaTeX versions are made from it and never edited by hand.
 
@@ -32,10 +27,10 @@ Markdown is plain text with a few simple marks. **You write the content, and the
 
 We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
-### Figures
-{: #figures-in-documents}
+## Figures
+{: #figures}
 
-**All figures in our documents must use PETE-style.** See [Figure style](#figures) below for the rules, the colors and the settings for each program.
+**All figures in our documents must use Coulomb6**, our figure style. See the [Coulomb6 page](/Coulomb6/) for the rules, the colors and the settings for each program.
 
 **Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PDF and as PNG with the same name. Then write this line where the figure should go, with an empty line before and after it:
 
@@ -47,7 +42,7 @@ The text in square brackets is the caption, and the part in parentheses is the f
 
 **It is better to always save both.** Journals prefer PDF for line plots, it stays sharp at any size, and a figure from a report often ends up in a paper or a thesis. **Only for internal reports, PNG alone is allowed**, with 300 dpi or more. When you change a figure, save both files again, or the old PDF will end up in your document.
 
-### Equations
+## Equations
 
 **Equations are written in LaTeX, inside the Markdown file.** Put a short one between single dollar signs, and a longer one between double dollar signs on lines of their own:
 
@@ -61,7 +56,7 @@ $$
 
 Only the equations are in LaTeX. The text around them stays in Markdown.
 
-### References
+## References
 {: #citations}
 
 **Citations are keys, and the reference list makes itself.** Every paper in Zotero has a short key, such as `schrodinger1926`. Write it in square brackets with an @ where you want the citation, and separate two or more with a semicolon:
@@ -80,7 +75,7 @@ To set it up (the [Zotero guide](/Zotero/) explains each step):
 
 **Never type a citation number or a reference list by hand.** The converter numbers the citations in the order they appear, writes the list, and formats it. If you add, move or delete a citation, everything is renumbered the next time you make the PDF. If a key is wrong, the converter tells you "Reference not found". Do check the details of each paper in Zotero, because the list is only as good as what is there.
 
-### One column or two
+## One column or two
 
 All our documents have the look of REVTeX, the LaTeX class of the American Physical Society. There are three versions, made from the same Markdown text:
 
@@ -104,21 +99,21 @@ In two columns, the length decides. Up to 3,750 words, the limit of a letter, yo
 
 When a journal, a funding agency or the university has its own template, that template wins. Our figures and tables stay the same.
 
-### Theses
+## Theses
 
 A thesis stays in Markdown until the very end. Each chapter is its own file, and we comment on it on GitHub like on any other document. One command joins the chapters and makes the PDF in the format of Florida Tech: title page, committee page, table of contents, lists of figures and tables, chapters, references and appendices ([example](/assets/pete-style/thesis.pdf)). The same command makes a PDF of a single chapter. We don't use Word for theses.
 
 The format follows the templates of the university library. We have not yet checked it against the official thesis manual, so show your PDF to the Office of Graduate Programs early.
 
-### What is done for you
+## What is done for you
 
 - The "Summary" section becomes the abstract.
 - Figures, tables and citations are numbered, and the reference list is written and formatted.
 - The LaTeX equations move to a paper unchanged.
-- Figures made in PETE-style fit one column exactly.
+- Figures made with Coulomb6 fit one column exactly.
 - The LaTeX version is a REVTeX file, ready to grow into a paper.
 
-### Download the document kit
+## Download the document kit
 
 **[pete-documents.zip](/assets/pete-style/pete-documents.zip)**: the starter file, a thesis folder, the converter, the examples and the instructions.
 
@@ -132,60 +127,6 @@ This makes `report.pdf`. Add `word`, `latex` or `all` at the end for the other f
 
 The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
 
-## Figure style
-{: #figures}
-
-PETE-style has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
-
-![Radial distributions of the hydrogen atom in PETE-style](/assets/pete-style/example-light.png){: width="480"}
-
-### The idea
-
-- **Six colors, called Coulomb6.** Black, cyan, wine, orange, purple and violet stay apart for color-blind readers and in grey print. There is a second set for dark slides.
-- **Axis labels are quantity/unit.** *E*/*E*<sub>h</sub>, not "Energy (E_h)". The numbers on an axis are pure numbers: a quantity divided by its unit.
-- **Never color alone.** Each color has its own line style.
-- **Drawn at the printed size.** Text is 9, 8 and 7.5 pt on paper, never scaled to fit.
-- **No clutter.** No title, grid or legend frame inside the figure. The caption explains it.
-
-| Wrong | Right |
-|---|---|
-| ![Program defaults](/assets/pete-style/wrong.png) | ![PETE-style](/assets/pete-style/right.png) |
-
-The [one-page rule sheet](/assets/pete-style/PETE-style-rules.pdf) has everything.
-
-### The colors
-
-**Where Coulomb6 comes from.** We developed Coulomb6 for our own publications, where a figure often has several lines, up to six. We wanted six colors that are easy to see as thin lines, easy to tell apart, and pleasant to look at together. We tested the set with simulations of the two forms of red-green color blindness (deuteranopia and protanopia) and in grey print: all six colors remain distinct. As a second safeguard, each color has its own line style.
-
-| | Light | Dark slides | Line |
-|---|---|---|---|
-| Black | `#000000` | `#E6E4DF` | solid |
-| Cyan | `#10C4E0` | `#10C4E0` | long dashes |
-| Wine | `#96223E` | `#E0708C` | short dashes |
-| Orange | `#F55904` | `#FF7D38` | dash-dotted |
-| Purple | `#420874` | `#9761B3` | dash-dot-dotted |
-| Violet | `#6A50FE` | `#9585FF` | dotted |
-
-The dark background is `#17171A`. The dark set is made for screens, not for grey print.
-
-![The same figure for a dark slide](/assets/pete-style/example-dark.png){: width="480"}
-
-### Download the figure style
-
-**[Everything in one file (pete-style.zip, 1.3 MB)](/assets/pete-style/pete-style.zip)**: the settings, an example for each program, the rule sheet and the instructions.
-
-| Program | How to install, in short | Status |
-|---|---|---|
-| matplotlib | copy `matplotlibrc` and the style files to your matplotlib folder | tested |
-| gnuplot | copy the lines of `pete-style.gp` into `~/.gnuplot` | tested |
-| R and ggplot2 | `source("pete_style.R")` | tested |
-| Plotly (Python) | `import pete_plotly` | tested |
-| LaTeX (pgfplots) | `\usepackage{pete-style}` | tested |
-| Excel, Word, PowerPoint | add the color set, copy the sample chart | not yet tested in Office |
-| Origin, MATLAB, Julia | see the instructions | not yet tested |
-
-The full instructions for Mac, Windows and Linux are in `README.md` inside the download. If you already have a settings file, add our lines to it instead of replacing it.
-
 ## License and help
 
-PETE-style is free to use and change under the MIT license. If something does not work in your program, please [write to me](mailto:rpeverati@fit.edu).
+PETE-style is free to use and change under the MIT license. If something does not work, please [write to me](mailto:rpeverati@fit.edu).
