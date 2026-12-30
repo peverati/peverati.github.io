@@ -23,7 +23,7 @@ PETE-style is the style of our group, for [documents](#documents) and for the [f
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
 - **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
-Markdown is plain text with a few simple marks. Nobody spends time on formatting, every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
+Markdown is plain text with a few simple marks. **You write the content, and the formatting is added automatically**: fonts, spacing, section titles, numbers and references all come out right when the converter makes the PDF. Every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
 **Equations are written in LaTeX, inside the Markdown file.** Put a short one between single dollar signs, and a longer one between double dollar signs on lines of their own:
 
@@ -48,6 +48,23 @@ The text in square brackets is the caption, and the part in parentheses is the f
 **It is better to always save both.** Journals prefer PDF for line plots, it stays sharp at any size, and a figure from a report often ends up in a paper or a thesis. **Only for internal reports, PNG alone is allowed**, with 300 dpi or more. When you change a figure, save both files again, or the old PDF will end up in your document.
 
 **All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
+
+**Citations are keys, and the reference list makes itself.** Every paper in Zotero has a short key, such as `schrodinger1926`. Write it in square brackets with an @ where you want the citation, and separate two or more with a semicolon:
+{: #citations}
+
+```
+The equation is 100 years old [@schrodinger1926].
+Others have solved it since [@kolos1964; @pachucki2016].
+```
+
+To set it up:
+
+1. Install the free [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin in Zotero. It gives each paper its key.
+2. In Zotero, make a collection for your document. Right-click it, choose Export Collection, then the format Better BibTeX, and tick "Keep updated", so new papers are added to the file by themselves.
+3. Save it as `references.bib`, next to your document.
+4. Write `bibliography: references.bib` at the top of the document, and `# References` as the last title. Both are already in the starter file.
+
+**Never type a citation number or a reference list by hand.** The converter numbers the citations in the order they appear, writes the list, and formats it. If you add, move or delete a citation, everything is renumbered the next time you make the PDF. If a key is wrong, the converter tells you "Reference not found". Do check the details of each paper in Zotero, because the list is only as good as what is there.
 
 We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
@@ -84,7 +101,7 @@ The format follows the templates of the university library. We have not yet chec
 ### What is done for you
 
 - The "Summary" section becomes the abstract.
-- Figures, tables and references are numbered.
+- Figures, tables and citations are numbered, and the reference list is written and formatted.
 - The LaTeX equations move to a paper unchanged.
 - Figures made in PETE-style fit one column exactly.
 - The LaTeX version is a REVTeX file, ready to grow into a paper.
