@@ -14,6 +14,11 @@ header:
 
 PETE-style is the style of our group, for [documents](#documents) and for the [figures](#figures) in them. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
 
+On this page:
+
+- **[Documents](#documents):** [the rule](#the-rule), [figures](#figures-in-documents), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [download](#download-the-document-kit)
+- **[Figure style](#figures):** [the idea](#the-idea), [the colors](#the-colors), [download](#download-the-figure-style)
+
 ## Documents
 
 ### The rule
@@ -24,6 +29,25 @@ PETE-style is the style of our group, for [documents](#documents) and for the [f
 - **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
 Markdown is plain text with a few simple marks. **You write the content, and the formatting is added automatically**: fonts, spacing, section titles, numbers and references all come out right when the converter makes the PDF. Every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
+
+We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
+
+### Figures
+{: #figures-in-documents}
+
+**All figures in our documents must use PETE-style.** See [Figure style](#figures) below for the rules, the colors and the settings for each program.
+
+**Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PDF and as PNG with the same name. Then write this line where the figure should go, with an empty line before and after it:
+
+```
+![Energy levels of the hydrogen atom.](figures/energies.png)
+```
+
+The text in square brackets is the caption, and the part in parentheses is the file. Always write the name of the PNG, because GitHub cannot show a PDF inside the text. The converter uses the PDF for the final document when there is one, and numbers the figure for you. In a thesis chapter, write `../figures/` instead of `figures/`.
+
+**It is better to always save both.** Journals prefer PDF for line plots, it stays sharp at any size, and a figure from a report often ends up in a paper or a thesis. **Only for internal reports, PNG alone is allowed**, with 300 dpi or more. When you change a figure, save both files again, or the old PDF will end up in your document.
+
+### Equations
 
 **Equations are written in LaTeX, inside the Markdown file.** Put a short one between single dollar signs, and a longer one between double dollar signs on lines of their own:
 
@@ -37,20 +61,10 @@ $$
 
 Only the equations are in LaTeX. The text around them stays in Markdown.
 
-**Figures are separate files, and the Markdown file points to them.** Save each figure in a folder called `figures`, next to your document, as PDF and as PNG with the same name. Then write this line where the figure should go, with an empty line before and after it:
-
-```
-![Energy levels of the hydrogen atom.](figures/energies.png)
-```
-
-The text in square brackets is the caption, and the part in parentheses is the file. Always write the name of the PNG, because GitHub cannot show a PDF inside the text. The converter uses the PDF for the final document when there is one, and numbers the figure for you. In a thesis chapter, write `../figures/` instead of `figures/`.
-
-**It is better to always save both.** Journals prefer PDF for line plots, it stays sharp at any size, and a figure from a report often ends up in a paper or a thesis. **Only for internal reports, PNG alone is allowed**, with 300 dpi or more. When you change a figure, save both files again, or the old PDF will end up in your document.
-
-**All figures in our documents must use PETE-style.** See [Figures](#figures) below for the rules, the colors and the settings for each program.
+### References
+{: #citations}
 
 **Citations are keys, and the reference list makes itself.** Every paper in Zotero has a short key, such as `schrodinger1926`. Write it in square brackets with an @ where you want the citation, and separate two or more with a semicolon:
-{: #citations}
 
 ```
 The equation is 100 years old [@schrodinger1926].
@@ -65,8 +79,6 @@ To set it up (the [Zotero guide](/Zotero/) explains each step):
 4. Write `bibliography: references.bib` at the top of the document, and `# References` as the last title. Both are already in the starter file.
 
 **Never type a citation number or a reference list by hand.** The converter numbers the citations in the order they appear, writes the list, and formats it. If you add, move or delete a citation, everything is renumbered the next time you make the PDF. If a key is wrong, the converter tells you "Reference not found". Do check the details of each paper in Zotero, because the list is only as good as what is there.
-
-We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
 ### One column or two
 
@@ -120,7 +132,8 @@ This makes `report.pdf`. Add `word`, `latex` or `all` at the end for the other f
 
 The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
 
-## Figures
+## Figure style
+{: #figures}
 
 PETE-style has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
 
