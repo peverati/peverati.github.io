@@ -61,11 +61,15 @@ All our documents have the look of REVTeX, the LaTeX class of the American Physi
 | Looks like | a clean report | a letter in *Physical Review Letters* | a full article in *Physical Review* |
 | Section titles | on the left | centered | centered and numbered: I, then A, then 1 |
 | At the top of the file | nothing, it is the default | `columns: 2` | `columns: 2` |
-| Example | [PDF](/assets/pete-style/starter.pdf) | [PDF](/assets/pete-style/starter-two-columns.pdf) | [PDF](/assets/pete-style/starter-long.pdf) |
+| Example<br>(click to open) | [![A report in one column](/assets/pete-style/document-one.png)](/assets/pete-style/starter.pdf) | [![The same report as a letter](/assets/pete-style/document-two.png)](/assets/pete-style/starter-two-columns.pdf) | [![The same report with numbered sections](/assets/pete-style/document-long.png)](/assets/pete-style/starter-long.pdf) |
+{: .pete-columns}
 
-| One column | Two columns, short | Two columns, long |
-|---|---|---|
-| ![A report in one column](/assets/pete-style/document-one.png) | ![The same report as a letter](/assets/pete-style/document-two.png) | ![The same report with numbered sections](/assets/pete-style/document-long.png) |
+<style>
+.pete-columns { display: table; table-layout: fixed; width: 100%; }
+.pete-columns th, .pete-columns td { width: 28%; vertical-align: top; overflow-wrap: break-word; }
+.pete-columns th:first-child, .pete-columns td:first-child { width: 16%; }
+.pete-columns img { display: block; width: 100%; }
+</style>
 
 In two columns, the length decides. Up to 3,750 words, the limit of a letter, you get the short version, and above that the long one. To choose yourself, write `numbered: yes` or `numbered: no` at the top.
 
