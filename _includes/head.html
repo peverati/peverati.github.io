@@ -12,11 +12,12 @@
 </script>
 
 <!-- For all browsers -->
+<!-- the number after ?v= changes with every update, so browsers never use an old style file with a new page -->
 <!-- dark and light version: follows the computer's setting until the reader chooses with the button -->
 <meta name="color-scheme" content="dark light">
-<link rel="stylesheet" id="css-dark" href="{{ '/assets/css/main.css' | relative_url }}" media="screen and (prefers-color-scheme: dark)">
-<link rel="stylesheet" id="css-light" href="{{ '/assets/css/light.css' | relative_url }}" media="print, (prefers-color-scheme: light)">
-<script src="{{ '/assets/js/colors.js' | relative_url }}"></script>
+<link rel="stylesheet" id="css-dark" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="screen and (prefers-color-scheme: dark)">
+<link rel="stylesheet" id="css-light" href="{{ '/assets/css/light.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="print, (prefers-color-scheme: light)">
+<script src="{{ '/assets/js/colors.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
 
 <!--[if IE]>
