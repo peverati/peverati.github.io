@@ -14,7 +14,23 @@ Software, databases, styles and guides from our group. Our own work is free to d
 
 ## New
 
-<div class="feature__wrapper">
+<style>
+@media (min-width: 37.5em) {
+  .two-by-two { display: flex; flex-wrap: wrap; gap: 0 4%; }
+  .two-by-two::after { display: none; }
+  .two-by-two .feature__item { float: none; clear: none; width: 48%; margin-left: 0; margin-right: 0; }
+}
+</style>
+
+<div class="feature__wrapper two-by-two">
+<div class="feature__item"><div class="archive__item">
+<div class="archive__item-teaser"><img src="/assets/resources/pete-style.png" alt="First page of a document in PETE-style"></div>
+<div class="archive__item-body">
+<h3 class="archive__item-title">PETE-style</h3>
+<p class="page__meta">December 2026</p>
+<div class="archive__item-excerpt"><p>One look for all our documents: write in Markdown, and one command makes a PDF, a Word or LaTeX file, or a web page, with equations, figures and references numbered.</p></div>
+<p><a href="/PETE-style/" class="btn btn--primary btn--small">Open</a></p>
+</div></div></div>
 <div class="feature__item"><div class="archive__item">
 <div class="archive__item-teaser"><img src="/assets/resources/coulomb6.png" alt="A figure in Coulomb6"></div>
 <div class="archive__item-body">
@@ -72,7 +88,6 @@ Reference data for testing and developing electronic structure methods.
 ## Guides
 
 - **[SB-DFT Primer](https://peverati.github.io/sb-dft_primer)** (2026): an introduction to density functional theory and symmetry breaking, for new members of the group.
-- **[PETE-style](/PETE-style/)** (2026): how our documents look, with a kit that turns Markdown into PDF, Word and LaTeX.
 - **[GitHub for the group](/GitHub/)** (2026): how we write, share and comment on documents. There is also an optional guide to [GitHub from the command line](/GitHub-command-line/).
 - **[Zotero for the group](/Zotero/)** (2026): how we collect papers and cite them in our documents.
 - **[The Devil in the Details](https://github.com/peverati/Devil_DFT_Tutorial_IJQC_2020)** (2020): files for our tutorial review on the overlooked choices in density functional calculations.
