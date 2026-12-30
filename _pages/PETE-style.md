@@ -67,7 +67,7 @@ Only the equations are in LaTeX. The text around them stays in Markdown.
 ## References
 {: #citations}
 
-**Start with the [Zotero guide](/Zotero/).** We keep all our references in Zotero, a free program, and the guide explains step by step how to set it up, alone or with other people. This section shows how to use those references in a document.
+**Start with the [Zotero guide](/Zotero/).** We keep all our references in Zotero, a free program, and the guide explains step by step how to set it up. This section shows how to use those references in a document.
 
 **Citations are keys, and the reference list makes itself.** Every paper in Zotero has a short key, such as `schrodinger1926`. Write it in square brackets with an @ where you want the citation, and separate two or more with a semicolon:
 
