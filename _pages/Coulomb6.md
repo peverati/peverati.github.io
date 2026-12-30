@@ -12,7 +12,9 @@ header:
 
 # One look for all our figures
 
-Coulomb6 is the figure style of our group, named after its six colors. It covers everything in a figure: colors, line styles, axis labels, fonts and sizes. **Every figure in our papers, theses and internal documents must use it.** The documents themselves follow [PETE-style](/PETE-style/).
+Coulomb6 is the figure style of our group, named after its six colors. It covers everything in a figure: colors, line styles, axis labels, fonts and sizes. **We use it for every figure in our papers, theses and internal documents.** The documents themselves follow [PETE-style](/PETE-style/).
+
+**These are guidelines, not strict laws.** Use your judgment and always look at the finished figure. If following a rule makes it look bad or hard to read, change that rule slightly. Readability, clarity and good looks always come first.
 
 On this page: [the idea](#the-idea), [the colors](#the-colors), [download](#download).
 
