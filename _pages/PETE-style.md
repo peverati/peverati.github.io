@@ -14,7 +14,7 @@ header:
 
 PETE-style is the document style of our group. The name is a nod to Pete the Panther, the mascot of Florida Tech. It also happens to stand for **PE**verati **TE**mplate.
 
-On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [download](#download-the-document-kit).
+On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations), [references](#citations), [one column or two](#one-column-or-two), [theses](#theses), [the converter](#download-the-document-kit).
 
 ## The rule
 
@@ -23,7 +23,7 @@ On this page: [the rule](#the-rule), [figures](#figures), [equations](#equations
 - **In Markdown:** progress reports, meeting notes, project plans, how-to guides, notes on calculations, first drafts of papers, and **theses, from the first page to the final PDF**.
 - **Not in Markdown:** papers once they are in the journal's template, documents that outside co-authors edit in Word, university forms, and slides.
 
-Markdown is plain text with a few simple marks. **You write the content, and the formatting is added automatically**: fonts, spacing, section titles, numbers and references all come out right when the converter makes the PDF. Every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
+Markdown is plain text with a few simple marks. **You write the content, and the formatting is added automatically**: fonts, spacing, section titles, numbers and references all come out right when [the converter](#download-the-document-kit) makes the PDF. Every change can be followed, and the same file becomes a PDF, a Word file or the start of a paper.
 
 We share the files and comment on them on GitHub. The [GitHub guide for the group](/GitHub/) explains how, step by step.
 
@@ -67,6 +67,8 @@ Only the equations are in LaTeX. The text around them stays in Markdown.
 ## References
 {: #citations}
 
+**Start with the [Zotero guide](/Zotero/).** We keep all our references in Zotero, a free program, and the guide explains step by step how to set it up, alone or with other people. This section shows how to use those references in a document.
+
 **Citations are keys, and the reference list makes itself.** Every paper in Zotero has a short key, such as `schrodinger1926`. Write it in square brackets with an @ where you want the citation, and separate two or more with a semicolon:
 
 ```
@@ -74,7 +76,7 @@ The equation is 100 years old [@schrodinger1926].
 Others have solved it since [@kolos1964; @pachucki2016].
 ```
 
-To set it up (the [Zotero guide](/Zotero/) explains each step):
+The setup in short:
 
 1. Install the free [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin in Zotero, and set its key formula to `auth.lower + year`. It gives each paper its key.
 2. In Zotero, make a collection for your document. Right-click it, choose Export Collection, then the format Better BibTeX, and tick "Keep updated", so new papers are added to the file by themselves.
@@ -113,25 +115,69 @@ A thesis stays in Markdown until the very end. Each chapter is its own file, and
 
 The format follows the templates of the university library. We have not yet checked it against the official thesis manual, so show your PDF to the Office of Graduate Programs early.
 
-## What is done for you
+## The converter
+{: #download-the-document-kit}
 
-- The "Summary" section becomes the abstract.
-- Figures, tables and citations are numbered, and the reference list is written and formatted.
-- The LaTeX equations move to a paper unchanged.
-- Figures made with Coulomb6 fit one column exactly.
-- The LaTeX version is a REVTeX file, ready to grow into a paper.
+The converter is a small program that turns your Markdown file into a finished document. You run it with one command, on your own computer. It is part of our document kit:
 
-## Download the document kit
+**[Download the document kit (pete-documents.zip)](/assets/pete-style/pete-documents.zip)**: the converter, the starter file, a thesis folder, examples and instructions.
 
-**[pete-documents.zip](/assets/pete-style/pete-documents.zip)**: the starter file, a thesis folder, the converter, the examples and the instructions.
+### What it does
 
-Copy `starter.md`, write in it, and run one command (on Windows, `python` instead of `python3`):
+- It sets the fonts, the spacing, the title and the section titles.
+- It turns the "Summary" section into the abstract.
+- It numbers the figures, tables and citations, and writes the reference list.
+- For a PDF, it uses the PDF of each figure when there is one, and the PNG otherwise.
+- It moves the LaTeX equations into the document unchanged.
+
+It never changes your `.md` file.
+
+### Install it once
+
+1. Install [Python](https://www.python.org).
+2. Install [Pandoc](https://pandoc.org/installing.html), the free program that translates Markdown into other formats.
+3. For PDFs, install LaTeX: [MacTeX](https://tug.org/mactex/) on a Mac, [TeX Live](https://tug.org/texlive/) on Windows or Linux. It is a big download, so give it time.
+4. Unzip the document kit into your home folder, and leave it there. It is the folder `pete-documents`.
+
+### Make a document
+
+1. Copy `starter.md` from the kit into a folder of its own, and give it a new name, for example `report.md`. Put your `figures` folder and `references.bib` next to it.
+2. Write your text in it, and save.
+3. Open a terminal in that folder. On a Mac, open the Terminal app, type `cd` and a space, drag the folder into the window, and press Return.
+4. Run the converter (on Windows, type `python` instead of `python3`):
 
 ```
 python3 ~/pete-documents/convert.py report.md
 ```
 
-This makes `report.pdf`. Add `word`, `latex`, `web` or `all` at the end for the other formats. `web` makes one `.html` file with the figures inside, which opens in any browser and is the easiest version to read with a screen reader. You need Python, [Pandoc](https://pandoc.org/installing.html) and, for PDFs, LaTeX.
+After a few seconds it says "Made", followed by the name of the new file. `report.pdf` is now next to `report.md`. To change something, edit `report.md` and run the same command again. The new PDF replaces the old one, so anything you changed by hand in the PDF, Word or LaTeX file is lost.
+
+### Choose the format
+
+Add one word at the end of the command:
+
+| Add | You get | Good for |
+|---|---|---|
+| nothing | `report.pdf` | reading, printing and sending |
+| `word` | `report.docx` | someone who can only comment in Word |
+| `latex` | `report.tex` | starting a paper, because it is a REVTeX file |
+| `web` | `report.html` | reading in any browser, and with a screen reader. The figures are inside the file |
+| `all` | all four | |
+
+For example, `python3 ~/pete-documents/convert.py report.md word` makes the Word file.
+
+The look is set at the top of the `.md` file, not in the command: `columns: 2` gives [two columns](#one-column-or-two). For a thesis, run the converter on `thesis.md` for the whole thesis, or on one file in `chapters` for that chapter alone. A thesis is made as PDF or LaTeX only.
+
+### If something goes wrong
+
+| The converter says | What to do |
+|---|---|
+| "is not a Markdown file I can find" | Check the file name, and that the terminal is in the right folder. |
+| "is not installed, or this terminal cannot find it" | Install the program it names. If you just did, close the terminal and open a new one. |
+| "Reference not found" | The PDF is made, but a citation key is wrong. Compare it with the key in Zotero. |
+| "Tip: no description yet for" a figure | The document is made. Add the [description](#figures) of that figure. |
+| "File ... not found" | A figure is missing, or its name is different in the text. |
+| "Undefined control sequence" | There is a typing mistake in an equation. The lines below the message show where. |
 
 The kit is tested on a Mac, but not yet on Windows or Linux, or in Microsoft Word.
 
