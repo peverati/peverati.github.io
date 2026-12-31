@@ -18,7 +18,7 @@ Coulomb6 is the figure style of our group, named after its six colors. It covers
 
 **These are guidelines, not strict laws.** Use your judgment and always look at the finished figure. If following a rule makes it look bad or hard to read, change that rule slightly. Readability, clarity and good looks always come first.
 
-On this page: [the idea](#the-idea), [the colors](#the-colors), [download](#download).
+On this page: [the idea](#the-idea), [the colors](#the-colors), [the gradients](#the-gradients), [download](#download).
 
 Coulomb6 has settings files for matplotlib, gnuplot, R, Plotly, LaTeX, Excel and more, so our figures look alike whoever makes them and whatever program they use.
 
@@ -77,6 +77,30 @@ The light set is for a white background. Cyan and orange are too pale for small 
 
 ![The same figure for a dark slide](/assets/coulomb6/example-dark.png){: width="480"}
 
+## The gradients
+
+For maps, such as an energy surface or an orbital, there are three standard gradients and two spares. All five are built from the six colors, with darker and lighter shades at the ends.
+
+![The five gradients: Cold, Warm, Sign, Green and Sign 2](/assets/coulomb6/gradients.png){: width="480"}
+
+| | Gradient | Runs | Use it for |
+|---|---|---|---|
+| 1 | **Cold** | dark indigo, cyan, cream | energies and other landscapes |
+| 2 | **Warm** | dark wine, orange, cream | densities and probabilities |
+| 3 | **Sign** | dark cyan, white, wine | anything with plus and minus: orbitals, potentials, differences |
+| spare | **Green** | dark green, light green, cream | a third quantity next to Cold and Warm |
+| spare | **Sign 2** | indigo, white, dark orange | a second quantity with plus and minus |
+
+- **One quantity, one gradient.** It keeps that gradient in every figure of a paper.
+- Gradients are for maps, and for color bars that show a number. Up to six separate curves use the six colors.
+- With Sign, white is exactly zero. Use the same range on both sides, for example −0.2 to 0.2. Wine is plus and cyan is minus, unless your field has its own habit. Say which is which in the caption.
+- Cold, Warm and Green go steadily from dark to light, so they also work in grey print. In both Sign gradients the two sides look the same in grey: add the zero line, or + and − labels.
+- Add a color bar with a label, quantity/unit, unless only the shape matters.
+- Lines, points and labels on top of a map are white on the dark parts and black on the light parts.
+- No rainbow gradients.
+
+We tested all five with the same color-blindness simulations as the six colors. The steps are nearly even, so equal differences in the data look about equally big.
+
 ## The markers
 
 ![The six markers, filled and open, in the six colors](/assets/coulomb6/markers.png){: width="480"}
@@ -115,7 +139,7 @@ The files set these for you where the program allows it.
 
 ## Download
 
-**[Everything in one file (coulomb6.zip, 1.3 MB)](/assets/coulomb6/coulomb6.zip)**: the settings, an example for each program, the rule sheet and the instructions.
+**[Everything in one file (coulomb6.zip, 1.4 MB)](/assets/coulomb6/coulomb6.zip)**: the settings, an example for each program, the rule sheet and the instructions.
 
 | Program | How to install, in short | Status |
 |---|---|---|
