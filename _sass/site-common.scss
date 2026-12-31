@@ -31,3 +31,12 @@ pre, pre.highlight, .highlight pre, pre code { white-space: pre-wrap; overflow-w
 
 /* pages appear at once, without the fade-in of the theme */
 #main, .page__hero, .page__hero--overlay, .page__footer, .initial-content, .masthead { animation: none; -webkit-animation: none; }
+
+/* teaching page: a book cover next to its text, above it on narrow screens */
+.book-card { display: grid; grid-template-columns: 11em 1fr; gap: 0 1.75em; align-items: start; margin: 1.5em 0 2.5em; }
+.book-cover img { display: block; width: 100%; height: auto; border: 1px solid rgba(128, 128, 128, 0.6); border-radius: 3px; }
+.book-card h3 { margin: 0 0 0.5em; }
+.book-card p, .book-card ul { font-size: 0.85em; margin-bottom: 0.9em; }
+.book-card .book-course { margin: 0 0 0.25em; font-weight: bold; }
+.book-card .btn { font-size: 1em; margin: 0 0.4em 0.4em 0; }
+@media (max-width: 37.5em) { .book-card { grid-template-columns: 1fr; } .book-cover { max-width: 11em; margin-bottom: 1em; } }
